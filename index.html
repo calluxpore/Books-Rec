@@ -7,21 +7,14 @@
   <title>The Shelf · Book recommendations</title>
   <meta name="description" content="Books I'm reading, books I've read, and the ones I recommend.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f5f0e6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%231E4D3B'/><path d='M10 9.5c2.4-.9 4.4-.6 6 .9 1.6-1.5 3.6-1.8 6-.9V22c-2.4-.9-4.4-.6-6 .9-1.6-1.5-3.6-1.8-6-.9z' fill='%23FAF7F0'/></svg>">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23191919'/><path d='M10 9.5c2.4-.9 4.4-.6 6 .9 1.6-1.5 3.6-1.8 6-.9V22c-2.4-.9-4.4-.6-6 .9-1.6-1.5-3.6-1.8-6-.9z' fill='%23ffffff'/></svg>">
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23000000'/><path d='M10 9.5c2.4-.9 4.4-.6 6 .9 1.6-1.5 3.6-1.8 6-.9V22c-2.4-.9-4.4-.6-6 .9-1.6-1.5-3.6-1.8-6-.9z' fill='%23ffffff'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap"
-    rel="stylesheet">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Inter+Tight:wght@400;500;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script>
@@ -37,13 +30,8 @@
 
   <header class="topbar">
     <div class="topbar__row">
-      <a class="logo" href="./" aria-label="Home">
-        <span class="logo__mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32">
-            <path d="M10 9.5c2.4-.9 4.4-.6 6 .9 1.6-1.5 3.6-1.8 6-.9V22c-2.4-.9-4.4-.6-6 .9-1.6-1.5-3.6-1.8-6-.9z" />
-          </svg>
-        </span>
-        <span class="logo__name"><span data-owner>My</span> Shelf</span>
+      <a class="wordmark" href="./" aria-label="Home">
+        <span class="wordmark__glyph" aria-hidden="true">✱</span> <span class="wordmark__owner"><span data-owner>My</span> </span>Shelf
       </a>
 
       <label class="search">
@@ -70,12 +58,12 @@
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__inner">
+      <div class="container hero__inner">
         <div class="hero__text">
-          <h1 id="hero-title" class="hero__title">Books worth<br> your evenings</h1>
+          <h1 id="hero-title" class="hero__title">Books worth your evenings</h1>
           <p class="hero__sub" data-tagline></p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#filters" data-browse>Browse the shelf</a>
+            <a class="btn" href="#filters" data-browse>Browse the shelf</a>
             <button class="btn btn--secondary" type="button" data-surprise>
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="3.5" y="3.5" width="17" height="17" rx="4" />
@@ -86,19 +74,19 @@
               Surprise me
             </button>
           </div>
-          <p class="hero__facts">
-            <span><strong data-stat="total">0</strong> books</span>
-            <span><strong data-stat="authors">0</strong> authors</span>
-            <span><strong data-stat="genres">0</strong> genres</span>
-            <span><strong data-stat="series">0</strong> series</span>
-          </p>
+          <dl class="hero__facts">
+            <div><dt>Books</dt><dd data-stat="total">0</dd></div>
+            <div><dt>Authors</dt><dd data-stat="authors">0</dd></div>
+            <div><dt>Genres</dt><dd data-stat="genres">0</dd></div>
+            <div><dt>Series</dt><dd data-stat="series">0</dd></div>
+          </dl>
         </div>
         <div class="collage" data-collage role="group" aria-label="A few covers from the shelf"></div>
       </div>
     </section>
 
     <section class="filters" id="filters" aria-label="Filter books">
-      <div class="filters__inner">
+      <div class="container filters__inner">
         <div class="genres">
           <button class="genres__arrow genres__arrow--prev" type="button" aria-label="Scroll genres left"
             data-scroll="-1" hidden>
@@ -128,26 +116,31 @@
     </section>
 
     <section id="feed" class="feed" aria-labelledby="feed-title">
-      <div class="feed__head">
-        <div>
-          <h2 id="feed-title" data-feed-title>Everything on the shelf</h2>
-          <p class="feed__count" data-feed-count aria-live="polite"></p>
+      <div class="container">
+        <div class="section-bar">
+          <h2 id="feed-title" class="section-bar__title" data-feed-title>Everything on the shelf</h2>
+          <p class="section-bar__count" data-feed-count aria-live="polite"></p>
         </div>
         <div class="active" data-active></div>
-      </div>
-      <div class="masonry" data-masonry role="list"></div>
-      <div class="sentinel" data-sentinel aria-hidden="true"></div>
-      <div class="empty" data-empty hidden>
-        <p>No books match these filters.</p><button class="btn btn--secondary" type="button" data-clear>Clear
-          filters</button>
+        <div class="masonry" data-masonry role="list"></div>
+        <div class="sentinel" data-sentinel aria-hidden="true"></div>
+        <div class="empty" data-empty hidden>
+          <p>No books match these filters.</p>
+          <button class="btn btn--secondary" type="button" data-clear>Clear filters</button>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>Kept by <span data-owner-plain>me</span>, one book at a time.</p>
-    <p>Reading log through <span data-updated></span></p>
+    <p class="footer__lead">Kept by <span data-owner-plain>me</span>, one book at a time.</p>
+    <button class="underline-link" type="button" data-top>Back to the top</button>
+    <p class="footer__meta">Reading log through <span data-updated></span></p>
   </footer>
+
+  <button class="to-top" type="button" data-top aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 15 12 9 18 15" /></svg>
+  </button>
 
   <dialog class="closeup" data-sheet aria-labelledby="closeup-title">
     <div class="closeup__inner" data-sheet-body></div>

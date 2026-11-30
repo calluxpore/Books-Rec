@@ -17,7 +17,7 @@
 
   const icon = {
     star: '<svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>',
-    half: '<svg viewBox="0 0 20 20" aria-hidden="true"><defs><linearGradient id="hs"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="var(--border)"/></linearGradient></defs><path fill="url(#hs)" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>',
+    half: '<svg viewBox="0 0 20 20" aria-hidden="true"><defs><linearGradient id="hs"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="var(--black-15)"/></linearGradient></defs><path fill="url(#hs)" d="m10 1.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg>',
     close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
     book: '<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 3.2c2-.9 4-.9 6 .4 2-1.3 4-1.3 6-.4V13c-2-.9-4-.9-6 .4-2-1.3-4-1.3-6-.4z"/></svg>',
     heart: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 14s-5.5-3.3-5.5-7.4A3 3 0 0 1 8 4.8a3 3 0 0 1 5.5 1.8C13.5 10.7 8 14 8 14z"/></svg>',
@@ -210,8 +210,8 @@
         <a class="card" href="#book/${esc(b.id)}" data-open="${esc(b.id)}" data-id="${esc(b.id)}">
           <div class="card__media">${media}</div>
           <div class="card__body">
-            <p class="card__title">${esc(b.title)}</p>
-            <p class="card__meta"><span class="card__author">${esc(b.author)}</span>${b.year ? `<span class="card__year">${b.year}</span>` : ""}</p>
+            <div class="card__row"><p class="card__title">${esc(b.title)}</p>${b.year ? `<span class="card__year">${b.year}</span>` : ""}</div>
+            <p class="card__author">${esc(b.author)}</p>
           </div>
         </a>
       </div>`;
@@ -225,14 +225,16 @@
   //     (covers + wrapped titles), not an estimate.
   //  3. After the last card, if one column overhangs by more than a whole card,
   //     move its last card to the shortest column (before paint, so nothing jumps).
-  const COL = 236, GUTTER = 16, BATCH = 30;
-  let current = [], shown = 0, cols = [], colW = COL, gen = 0, busy = false;
+  // Up to five columns inside the 1215px container (the design system's project grid).
+  const MIN_COL = 200, MAX_COLS = 5, ROW_GAP = 40, BATCH = 30;
+  const gutter = () => (innerWidth <= 767 ? 16 : 24);
+  let current = [], shown = 0, cols = [], colW = 0, gen = 0, busy = false;
 
   function columnsFor() {
     const host = $("[data-masonry]");
-    const avail = host.parentElement.clientWidth - 32;
-    const n = Math.max(2, Math.floor((avail + GUTTER) / (COL + GUTTER)));
-    const w = n === 2 && 2 * COL + GUTTER > avail ? Math.floor((avail - GUTTER) / 2) : COL;
+    const avail = host.clientWidth, g = gutter();
+    const n = Math.max(2, Math.min(MAX_COLS, Math.floor((avail + g) / (MIN_COL + g))));
+    const w = Math.floor((avail - (n - 1) * g) / n);
     return { n, w };
   }
 
@@ -269,7 +271,7 @@
     const { n, w } = columnsFor();
     colW = w;
     host.style.setProperty("--col", w + "px");
-    document.documentElement.style.setProperty("--feed-w", n * w + (n - 1) * GUTTER + "px");
+    host.style.setProperty("--col-gap", gutter() + "px");
     host.innerHTML = Array.from({ length: n }, () => '<div class="masonry__col"></div>').join("");
     cols = $$(".masonry__col", host);
     $("[data-feed-title]").textContent = feedTitle();
@@ -309,7 +311,7 @@
       const t = h.indexOf(Math.max(...h)), sIdx = h.indexOf(Math.min(...h));
       const last = cols[t].lastElementChild;
       if (!last) return;
-      const lh = last.offsetHeight + GUTTER;
+      const lh = last.offsetHeight + ROW_GAP;
       if (h[t] - h[sIdx] <= lh) return; // moving it would not shrink the gap
       cols[sIdx].appendChild(last);
     }
@@ -522,6 +524,10 @@
     const arrow = e.target.closest("[data-scroll]");
     if (arrow) return glide(track(), Number(arrow.dataset.scroll) * track().clientWidth * 0.8);
     if (e.target.closest("[data-browse]")) { e.preventDefault(); return toFilters(); }
+    if (e.target.closest("[data-top]")) {
+      if (smooth) smooth.to(0); else window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      return;
+    }
     if (e.target.closest("[data-surprise]")) {
       const pool = filtered().length ? filtered() : books;
       return openBook(pool[Math.floor(Math.random() * pool.length)].id);
@@ -553,7 +559,11 @@
   });
 
   const bar = $(".topbar");
-  const onScroll = () => bar.classList.toggle("is-scrolled", scrollY > 4);
+  const topBtn = $(".to-top");
+  const onScroll = () => {
+    bar.classList.toggle("is-scrolled", scrollY > 4);
+    topBtn.classList.toggle("is-shown", scrollY > innerHeight);
+  };
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
