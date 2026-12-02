@@ -129,6 +129,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 .icon-btn:hover { background: var(--tint-05); }
 .icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.icon-btn svg circle { fill: currentColor; stroke: none; }
 
 .theme-toggle .i-moon { display: none; }
 :root[data-theme="dark"] .theme-toggle .i-sun { display: none; }
@@ -332,8 +333,16 @@ button, input, select { font: inherit; color: inherit; }
 .closeup__media .ph { border-radius: var(--radius-15); }
 .closeup__media .ph__title { font-size: 32px; }
 .closeup__body { position: relative; display: flex; flex-direction: column; padding: var(--space-40) var(--space-40) var(--space-40) var(--space-16); }
-.closeup__close { position: absolute; top: var(--space-24); right: var(--space-24); }
-.closeup__tags { display: flex; gap: var(--space-8); flex-wrap: wrap; padding-right: 56px; }
+.closeup__controls { position: absolute; top: var(--space-24); right: var(--space-24); display: flex; gap: var(--space-8); }
+.closeup__dice svg { transition: transform .25s var(--spring); }
+.closeup__dice:hover svg { transform: rotate(22deg); }
+.closeup__dice.is-rolling svg { animation: dice-roll .45s var(--spring); }
+@keyframes dice-roll { from { transform: rotate(-180deg) scale(.85); } to { transform: none; } }
+.closeup__media.is-swapping,
+.closeup__body.is-swapping > :not(.closeup__controls) { animation: book-swap .3s var(--ease-out); }
+@keyframes book-swap { from { opacity: 0; } to { opacity: 1; } }
+.closeup__tags { display: flex; gap: var(--space-8); flex-wrap: wrap; min-height: 28px; padding-right: 56px; }
+.closeup__body--surprise .closeup__tags { padding-right: 112px; }
 .chip { display: inline-flex; align-items: center; padding: var(--space-4) var(--space-12); border: var(--border-1) solid var(--black-15); border-radius: var(--radius-20); font-family: var(--font-ui); font-size: 14px; line-height: 130%; color: var(--black-85); }
 .closeup h3 { margin: var(--space-24) 0 0; font-family: var(--font-text); font-size: 44px; line-height: 110%; font-weight: 700; color: var(--black-85); }
 .closeup__author { margin: var(--space-12) 0 0; font-size: 22px; line-height: 150%; }
@@ -409,6 +418,6 @@ button, input, select { font: inherit; color: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; }
-  .card:hover .card__media img, .card:hover .card__media .ph, .collage__tile:hover img, .to-top.is-shown:hover { transform: none !important; }
+  .card:hover .card__media img, .card:hover .card__media .ph, .collage__tile:hover img, .to-top.is-shown:hover, .closeup__dice:hover svg { transform: none !important; }
   html { scroll-behavior: auto; }
 }

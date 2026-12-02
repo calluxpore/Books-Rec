@@ -21,7 +21,8 @@
     close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
     book: '<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 3.2c2-.9 4-.9 6 .4 2-1.3 4-1.3 6-.4V13c-2-.9-4-.9-6 .4-2-1.3-4-1.3-6-.4z"/></svg>',
     heart: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 14s-5.5-3.3-5.5-7.4A3 3 0 0 1 8 4.8a3 3 0 0 1 5.5 1.8C13.5 10.7 8 14 8 14z"/></svg>',
-    check: '<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 8.5 3 3 7-7"/></svg>'
+    check: '<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 8.5 3 3 7-7"/></svg>',
+    dice: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3"/><circle cx="15.5" cy="15.5" r="1.3"/><circle cx="12" cy="12" r="1.3"/></svg>'
   };
 
   const stars = (n) => {
@@ -356,11 +357,14 @@
   /* ───────── close-up dialog ───────── */
   const sheet = $("[data-sheet]");
   let lastFocus = null;
+  let currentBookId = null;
 
-  function openBook(id) {
+  function openBook(id, { surprise = false } = {}) {
     const b = books.find((x) => x.id === id);
     if (!b) return;
-    lastFocus = document.activeElement;
+    const wasOpen = sheet.open;
+    if (!wasOpen) lastFocus = document.activeElement;
+    currentBookId = b.id;
     const facts = [
       b.readYear && ["Read in", b.readYear],
       b.year && ["Published", b.year],
@@ -373,9 +377,12 @@
     const sameAuthor = books.some((x) => x.id !== b.id && x.author === b.author);
 
     $("[data-sheet-body]").innerHTML = `
-      <div class="closeup__media">${b.cover ? `<img src="${esc(b.cover)}" alt="Cover of ${esc(b.title)}" referrerpolicy="no-referrer" data-cover>` : placeholder(b)}</div>
-      <div class="closeup__body">
-        <button class="icon-btn closeup__close" type="button" data-close aria-label="Close">${icon.close}</button>
+      <div class="closeup__media${wasOpen ? " is-swapping" : ""}">${b.cover ? `<img src="${esc(b.cover)}" alt="Cover of ${esc(b.title)}" referrerpolicy="no-referrer" data-cover>` : placeholder(b)}</div>
+      <div class="closeup__body${surprise ? " closeup__body--surprise" : ""}${wasOpen ? " is-swapping" : ""}">
+        <div class="closeup__controls">
+          ${surprise ? `<button class="icon-btn closeup__dice${wasOpen ? " is-rolling" : ""}" type="button" data-surprise aria-label="Roll again" title="Roll again">${icon.dice}</button>` : ""}
+          <button class="icon-btn closeup__close" type="button" data-close aria-label="Close">${icon.close}</button>
+        </div>
         <div class="closeup__tags">${(b.genres || []).map((g) => `<span class="chip">${esc(g)}</span>`).join("")}</div>
         <h3 id="closeup-title">${esc(b.title)}</h3>
         <p class="closeup__author">by ${esc(b.author)}</p>
@@ -388,12 +395,25 @@
           ${sameAuthor ? `<button class="btn btn--secondary" type="button" data-more="${esc(b.author)}">More by ${esc(b.author)}</button>` : ""}
         </div>
       </div>`;
-    if (smooth) smooth.stop();
-    sheet.showModal();
+    if (wasOpen) {
+      sheet.scrollTop = 0;
+      if (surprise) $("[data-surprise]", sheet)?.focus();
+    } else {
+      if (smooth) smooth.stop();
+      sheet.showModal();
+    }
     history.replaceState(null, "", "#book/" + encodeURIComponent(b.id));
   }
 
+  function surpriseMe() {
+    const base = filtered().length ? filtered() : books;
+    const pool = sheet.open && currentBookId && base.length > 1 ? base.filter((b) => b.id !== currentBookId) : base;
+    if (!pool.length) return;
+    openBook(pool[Math.floor(Math.random() * pool.length)].id, { surprise: true });
+  }
+
   sheet.addEventListener("close", () => {
+    currentBookId = null;
     if (location.hash.startsWith("#book/")) history.replaceState(null, "", location.pathname + location.search);
     lastFocus && lastFocus.focus && lastFocus.focus();
   });
@@ -528,10 +548,7 @@
       if (smooth) smooth.to(0); else window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
       return;
     }
-    if (e.target.closest("[data-surprise]")) {
-      const pool = filtered().length ? filtered() : books;
-      return openBook(pool[Math.floor(Math.random() * pool.length)].id);
-    }
+    if (e.target.closest("[data-surprise]")) return surpriseMe();
   });
 
   track().addEventListener("scroll", updateArrows, { passive: true });
