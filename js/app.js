@@ -6,7 +6,15 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
-  const state = { genres: new Set(), q: "", sort: "recent" };
+  const state = { genres: new Set(), q: "", sort: "random" };
+  const randomOrder = (() => {
+    const shuffled = books.slice();
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return new Map(shuffled.map((b, i) => [b, i]));
+  })();
 
   /* ───────── helpers ───────── */
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -138,6 +146,7 @@
   function filtered() {
     const list = books.filter((b) => matchGenre(b) && matchQuery(b));
     const by = {
+      random: (a, b) => randomOrder.get(a) - randomOrder.get(b),
       recent: (a, b) => (b.readYear || 0) - (a.readYear || 0) || a.title.localeCompare(b.title),
       rating: (a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title),
       title: (a, b) => a.title.replace(/^(the|a|an) /i, "").localeCompare(b.title.replace(/^(the|a|an) /i, "")),
@@ -152,7 +161,7 @@
     const p = new URLSearchParams();
     if (state.genres.size) p.set("genre", [...state.genres].join("|"));
     if (state.q.trim()) p.set("q", state.q.trim());
-    if (state.sort !== "recent") p.set("sort", state.sort);
+    if (state.sort !== "random") p.set("sort", state.sort);
     const qs = p.toString();
     history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
   }
@@ -160,7 +169,7 @@
     const p = new URLSearchParams(location.search);
     (p.get("genre") || "").split("|").filter((g) => ALL_GENRES.includes(g)).forEach((g) => state.genres.add(g));
     state.q = p.get("q") || "";
-    if (["recent", "rating", "title", "author", "series"].includes(p.get("sort"))) state.sort = p.get("sort");
+    if (["random", "recent", "rating", "title", "author", "series"].includes(p.get("sort"))) state.sort = p.get("sort");
     $("[data-search]").value = state.q;
     $("[data-sort]").value = state.sort;
   }
@@ -425,7 +434,7 @@
       state.q = more.dataset.more;
       $("[data-search]").value = state.q;
       state.genres.clear();
-      if (state.sort === "recent") { state.sort = "series"; $("[data-sort]").value = "series"; }
+      if (state.sort === "random" || state.sort === "recent") { state.sort = "series"; $("[data-sort]").value = "series"; }
       apply();
       toFilters();
     }
