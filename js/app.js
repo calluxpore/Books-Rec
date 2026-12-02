@@ -157,12 +157,12 @@
     return list.sort(by[state.sort]);
   }
 
-  // Filters live in the URL (?genre=Horror|Mystery&q=…&sort=…) so a view can be shared.
+  // Filters live in the URL (?genre=Horror|Mystery&q=…) so a view can be shared;
+  // sort always starts freshly shuffled on each page load/refresh.
   function writeURL() {
     const p = new URLSearchParams();
     if (state.genres.size) p.set("genre", [...state.genres].join("|"));
     if (state.q.trim()) p.set("q", state.q.trim());
-    if (state.sort !== "random") p.set("sort", state.sort);
     const qs = p.toString();
     history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
   }
@@ -170,9 +170,9 @@
     const p = new URLSearchParams(location.search);
     (p.get("genre") || "").split("|").filter((g) => ALL_GENRES.includes(g)).forEach((g) => state.genres.add(g));
     state.q = p.get("q") || "";
-    if (["random", "recent", "rating", "title", "author", "series"].includes(p.get("sort"))) state.sort = p.get("sort");
     $("[data-search]").value = state.q;
     $("[data-sort]").value = state.sort;
+    if (p.has("sort")) writeURL();
   }
 
   function apply() {
@@ -181,8 +181,9 @@
     writeURL();
   }
   function clearAll() {
-    state.genres.clear(); state.q = "";
+    state.genres.clear(); state.q = ""; state.sort = "random";
     $("[data-search]").value = "";
+    $("[data-sort]").value = state.sort;
     apply();
   }
 
