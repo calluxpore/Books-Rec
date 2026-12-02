@@ -46,14 +46,14 @@
   const ratios = new Map();
 
   /* ───────── hero collage ───────── */
-  // Six covers: the hand-picked ones from HERO_BOOKS first (in slot order),
-  // topped up with a daily shuffle if fewer than six are set.
+  // Six random covers, freshly shuffled on each page load/refresh.
   function renderCollage() {
-    const chosen = (data.hero || []).map((id) => books.find((b) => b.id === id)).filter((b) => b && b.cover);
-    let seed = Math.floor(Date.now() / 864e5);
-    const rand = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
-    const rest = books.filter((b) => b.cover && !chosen.includes(b)).sort(() => rand() - 0.5);
-    const picks = [...chosen, ...rest].slice(0, 6);
+    const pool = books.filter((b) => b.cover);
+    for (let i = pool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [pool[i], pool[j]] = [pool[j], pool[i]];
+    }
+    const picks = pool.slice(0, 6);
     $("[data-collage]").innerHTML = picks.map((b, n) => `
       <a class="collage__tile" href="#book/${esc(b.id)}" data-open="${esc(b.id)}" style="--n:${n}" aria-label="${esc(b.title)} by ${esc(b.author)}">
         <img src="${esc(b.cover)}" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer" data-cover>
