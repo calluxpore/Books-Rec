@@ -7,14 +7,15 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
   const state = { genres: new Set(), q: "", sort: "random" };
-  const randomOrder = (() => {
+  function buildRandomOrder() {
     const shuffled = books.slice();
     for (let i = shuffled.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
     }
     return new Map(shuffled.map((b, i) => [b, i]));
-  })();
+  }
+  let randomOrder = buildRandomOrder();
 
   /* ───────── helpers ───────── */
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -569,7 +570,11 @@
     st = setTimeout(() => { state.q = e.target.value; apply(); }, 150);
   });
   $("[data-search]").addEventListener("keydown", (e) => { if (e.key === "Enter") toFilters(); });
-  $("[data-sort]").addEventListener("change", (e) => { state.sort = e.target.value; apply(); });
+  $("[data-sort]").addEventListener("change", (e) => {
+    state.sort = e.target.value;
+    if (state.sort === "random") randomOrder = buildRandomOrder();
+    apply();
+  });
 
   // Hairline under the filter bar once it sticks below the top bar.
   const filtersEl = $(".filters");
@@ -600,7 +605,17 @@
   renderFilters();
   Promise.resolve(renderFeed()).then(() => watchReveal());
   stuck();
-  addEventListener("load", () => { track().scrollTo({ left: 0, behavior: "instant" }); updateArrows(); });
+  addEventListener("load", () => {
+    $("[data-sort]").value = state.sort;
+    track().scrollTo({ left: 0, behavior: "instant" });
+    updateArrows();
+  });
+  addEventListener("pageshow", (e) => {
+    if (!e.persisted) return;
+    randomOrder = buildRandomOrder();
+    renderCollage();
+    if (state.sort === "random") Promise.resolve(renderFeed()).then(() => watchReveal());
+  });
   const m = location.hash.match(/^#book\/(.+)$/);
   if (m) openBook(decodeURIComponent(m[1]));
 })();
