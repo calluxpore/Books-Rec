@@ -72,6 +72,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/71Kezi+HZeL._SL1500_.jpg"
     },
     {
+      "id": "a-brief-history-of-time",
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "cosmology"
+      ],
+      "year": 1988,
+      "readYear": 2026,
+      "pages": 241,
+      "isbn": "9789607023025",
+      "summary": "Stephen Hawking distills the biggest ideas in modern cosmology for general readers, exploring the Big Bang, black holes, the arrow of time and the search for a unified theory. Clear, concise and thought-provoking, it remains a landmark of popular science writing.",
+      "cover": "https://covers.openlibrary.org/b/id/10432365-L.jpg"
+    },
+    {
       "id": "a-caribbean-mystery",
       "title": "A Caribbean Mystery",
       "author": "Agatha Christie",
@@ -165,6 +185,26 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "A wealthy businessman collapses over his morning tea, and rye grain is found in his pocket. When more deaths follow the pattern of a nursery rhyme, Miss Marple arrives to see justice done for a former maid of hers.",
       "cover": "https://m.media-amazon.com/images/I/71iLGJ3uTkL._SL1500_.jpg"
+    },
+    {
+      "id": "a-short-history-of-nearly-everything",
+      "title": "A Short History of Nearly Everything",
+      "author": "Bill Bryson",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "history",
+        "non-fiction"
+      ],
+      "year": 2003,
+      "readYear": 2026,
+      "pages": 592,
+      "isbn": "9780385408189",
+      "summary": "With humor and wonder, Bill Bryson sets out to understand how we went from nothing at all to becoming human beings on a living planet. Interviewing scientists across geology, physics, biology and chemistry, he turns the history of science into an unforgettable story.",
+      "cover": "https://covers.openlibrary.org/b/id/12725620-L.jpg"
     },
     {
       "id": "a-third-university-is-possible",
@@ -275,6 +315,48 @@ window.SHELF = {
       "cover": "https://i.pinimg.com/originals/33/80/11/338011b6a864f6de559e991b1787cea6.png"
     },
     {
+      "id": "alterworld",
+      "title": "AlterWorld",
+      "author": "D. Rus",
+      "status": "read",
+      "series": "Play to Live",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "litrpg",
+        "gaming"
+      ],
+      "year": 2013,
+      "readYear": 2026,
+      "pages": 268,
+      "isbn": "9780990707905",
+      "summary": "When terminally ill gamer Max discovers a glitch allowing a person's consciousness to remain permanently inside a hyper-realistic virtual MMORPG, he chooses a second life in AlterWorld. What begins as an escape into magic and quests soon becomes a fight for survival as digital realms collide with reality.",
+      "cover": "https://covers.openlibrary.org/b/id/10178152-L.jpg"
+    },
+    {
+      "id": "an-ancient-path",
+      "title": "An Ancient Path",
+      "author": "Paul R. Fleischman",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "meditation",
+        "vipassana"
+      ],
+      "year": 2009,
+      "readYear": 2026,
+      "pages": 183,
+      "isbn": "9781681723013",
+      "summary": "Psychiatrist and Vipassana teacher Paul R. Fleischman presents a series of public talks exploring Vipassana meditation as taught by S.N. Goenka. Combining clinical insight with contemplative clarity, he examines mindfulness, suffering, ethics and mental peace.",
+      "cover": "https://covers.openlibrary.org/b/id/11994985-L.jpg"
+    },
+    {
       "id": "and-then-there-were-none",
       "title": "And Then There Were None",
       "author": "Agatha Christie",
@@ -291,6 +373,28 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "\"And Then There Were None\" by Agatha Christie is a classic mystery novel set on isolated Soldier Island off the coast of Devon. Ten strangers, each harboring a dark secret regarding a past death, are lured to an island mansion by a mysterious host. One by one, the guests are murdered in ways reflecting a sinister nursery rhyme, leaving the survivors in a desperate struggle to uncover the killer among them before none remain.",
       "cover": "https://m.media-amazon.com/images/I/71R6OrxffYL._SL1500_.jpg"
+    },
+    {
+      "id": "angels-demons",
+      "title": "Angels & Demons",
+      "author": "Dan Brown",
+      "status": "read",
+      "series": "Robert Langdon",
+      "seriesNumber": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "mystery",
+        "conspiracy"
+      ],
+      "year": 2000,
+      "readYear": 2026,
+      "pages": 575,
+      "isbn": "9789875808874",
+      "summary": "Summoned to CERN after a physicist is murdered and branded with the symbol of an ancient secret brotherhood, Harvard symbologist Robert Langdon discovers a stolen canister of volatile antimatter hidden beneath Vatican City. Langdon races through Rome's churches to stop a catastrophic blast.",
+      "cover": "https://covers.openlibrary.org/b/id/11408459-L.jpg"
     },
     {
       "id": "antifragile",
@@ -338,6 +442,28 @@ window.SHELF = {
       "cover": "https://covers.openlibrary.org/b/isbn/9780330513418-L.jpg?default=false"
     },
     {
+      "id": "artemis-fowl",
+      "title": "Artemis Fowl",
+      "author": "Eoin Colfer",
+      "status": "read",
+      "series": "Artemis Fowl",
+      "seriesNumber": 1,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "ya",
+        "adventure"
+      ],
+      "year": 2001,
+      "readYear": 2026,
+      "pages": 288,
+      "isbn": "9783551357793",
+      "summary": "Twelve-year-old criminal mastermind Artemis Fowl discovers that fairies are real—and heavily armed—and hatches a daring scheme to kidnap one for a fortune in gold. Holed up in Fowl Manor with his loyal bodyguard Butler, Artemis faces an elite fairy rescue squad in a battle of wits.",
+      "cover": "https://covers.openlibrary.org/b/id/10212689-L.jpg"
+    },
+    {
       "id": "at-bertrams-hotel",
       "title": "At Bertram's Hotel",
       "author": "Agatha Christie",
@@ -375,6 +501,46 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/817HaeblezL._SL1500_.jpg"
     },
     {
+      "id": "big-bang",
+      "title": "Big Bang",
+      "author": "Simon Singh",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "cosmology",
+        "history"
+      ],
+      "year": 2004,
+      "readYear": 2026,
+      "pages": 532,
+      "isbn": "9788373595095",
+      "summary": "Science writer Simon Singh chronicles the centuries-long scientific quest to uncover the origin of the universe. From ancient astronomers and Einstein's relativity to Edwin Hubble and cosmic microwave background radiation, he tells the lively story of how the Big Bang theory triumphed.",
+      "cover": "https://covers.openlibrary.org/b/id/11508-L.jpg"
+    },
+    {
+      "id": "bodhisattva-mind",
+      "title": "Bodhisattva Mind",
+      "author": "Pema Chödrön, Śāntideva",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "buddhism",
+        "meditation"
+      ],
+      "year": 2006,
+      "readYear": 2026,
+      "isbn": "9781591795353",
+      "format": "audio",
+      "summary": "In this recorded teaching series, Buddhist teacher Pema Chödrön unpacks Shantideva's classic Guide to the Bodhisattva's Way of Life. With warmth and humor, she offers practical ways to work with anger, fear and daily obstacles by cultivating compassion and courage.",
+      "cover": "https://covers.openlibrary.org/b/id/865148-L.jpg"
+    },
+    {
       "id": "brilliance-by-design",
       "title": "Brilliance by Design",
       "author": "Vicki Halsey",
@@ -391,6 +557,49 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Vicki Halsey offers a practical model for designing training and presentations that keep learners engaged. She focuses on connecting with an audience, making content stick and helping people apply what they learn.",
       "cover": "https://covers.openlibrary.org/b/olid/OL37047439M-L.jpg"
+    },
+    {
+      "id": "buddha-vol-1-kapilavastu",
+      "title": "Buddha Vol 1 - Kapilavastu",
+      "author": "Osamu Tezuka",
+      "status": "read",
+      "series": "Buddha",
+      "seriesNumber": 1,
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "manga",
+        "graphic-novel",
+        "buddhism"
+      ],
+      "year": 1972,
+      "readYear": 2026,
+      "pages": 400,
+      "isbn": "9780007224517",
+      "summary": "Master manga artist Osamu Tezuka begins his epic retelling of the life of Siddhartha Gautama in ancient India. Opening with stories of slaves, warriors and an enigmatic young boy named Chapra, the volume sets the stage for the future Buddha's birth amid rigid caste divisions.",
+      "cover": "https://covers.openlibrary.org/b/id/6746925-L.jpg"
+    },
+    {
+      "id": "buddha-vol-2-the-four-encounters",
+      "title": "Buddha Vol 2 - The Four Encounters",
+      "author": "Osamu Tezuka",
+      "status": "read",
+      "series": "Buddha",
+      "seriesNumber": 2,
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "manga",
+        "graphic-novel",
+        "buddhism"
+      ],
+      "year": 1973,
+      "readYear": 2026,
+      "isbn": "9780007224524",
+      "summary": "Continuing Osamu Tezuka's dramatic manga biography, young Prince Siddhartha grows up shielded inside palace walls while longing to understand the world outside. Witnessing old age, sickness, death and an ascetic monk, he confronts suffering and sets out on his spiritual quest.",
+      "cover": "https://covers.openlibrary.org/b/id/6746926-L.jpg"
     },
     {
       "id": "building-a-second-brain",
@@ -470,6 +679,47 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/51CG2-K3fOL._SY385_.jpg"
     },
     {
+      "id": "chariots-of-the-gods",
+      "title": "Chariots of the Gods",
+      "author": "Erich von Däniken",
+      "status": "read",
+      "genres": [
+        "Non-fiction"
+      ],
+      "tags": [
+        "non-fiction",
+        "history",
+        "mystery"
+      ],
+      "year": 1968,
+      "readYear": 2026,
+      "pages": 190,
+      "summary": "Erich von Däniken presents his controversial ancient-astronaut hypothesis, arguing that ancient monuments, texts and artifacts—from the Egyptian pyramids to the Nazca lines—reflect prehistoric visits by extraterrestrial beings. A cultural phenomenon that sparked decades of debate.",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/89/81/2b/89812b50-362a-1b82-b830-324d17cf46d5/9781101076125.d.jpg/600x600bb.jpg"
+    },
+    {
+      "id": "children-of-the-mind",
+      "title": "Children of the Mind",
+      "author": "Orson Scott Card",
+      "status": "read",
+      "series": "Ender's Saga",
+      "seriesNumber": 4,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "philosophy",
+        "space"
+      ],
+      "year": 1996,
+      "readYear": 2026,
+      "pages": 384,
+      "isbn": "9780356501871",
+      "summary": "Facing imminent destruction by the Starways fleet, Ender Wiggin's allies harness faster-than-light travel to search for a new home while racing to save Jane, the sentient AI holding their worlds together. As Ender's mind fractures into separate beings, humanity confronts its ultimate destiny.",
+      "cover": "https://covers.openlibrary.org/b/id/9315107-L.jpg"
+    },
+    {
       "id": "closed-casket-by-sophie-hannah",
       "title": "Closed Casket by Sophie Hannah",
       "author": "Sophie Hannah",
@@ -530,6 +780,26 @@ window.SHELF = {
       "cover": "https://covers.openlibrary.org/b/id/12501133-L.jpg"
     },
     {
+      "id": "cosmos",
+      "title": "Cosmos",
+      "author": "Carl Sagan",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "astronomy",
+        "classic"
+      ],
+      "year": 1980,
+      "readYear": 2026,
+      "pages": 354,
+      "isbn": "9781537058504",
+      "summary": "Astronomer Carl Sagan traces fifteen billion years of cosmic evolution alongside the story of human science and exploration. Blending astronomy, history and philosophy, Cosmos celebrates curiosity, our fragile Earth and humanity's place in an unimaginably vast universe.",
+      "cover": "https://covers.openlibrary.org/b/id/8283901-L.jpg"
+    },
+    {
       "id": "dark-matter",
       "title": "Dark Matter",
       "author": "Blake Crouch",
@@ -546,6 +816,26 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "It is Basically a story of physics professor who fights all odds to get back to her loved ones. Plot has quantum physics as mode of travel inside the book.",
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1472119680l/27833670._SY475_.jpg"
+    },
+    {
+      "id": "darksiders-the-abomination-vault",
+      "title": "Darksiders - The Abomination Vault",
+      "author": "Ari Marmell",
+      "status": "read",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "dark-fantasy",
+        "video-games"
+      ],
+      "year": 2012,
+      "readYear": 2026,
+      "pages": 368,
+      "isbn": "9781781165256",
+      "summary": "Long before the apocalypse breaks across Earth, the Charred Council dispatches the Horsemen Death and War to investigate a forbidden weapon forged by the ancient Nephilim. Racing against dark forces seeking to unlock the Abomination Vault, the brothers confront secrets of their own past.",
+      "cover": "https://covers.openlibrary.org/b/id/8776097-L.jpg"
     },
     {
       "id": "day-ideation-workshop",
@@ -817,6 +1107,28 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81R2xFg5NnL._SL1500_.jpg"
     },
     {
+      "id": "dune",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "status": "read",
+      "series": "Dune",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "classic",
+        "space-opera"
+      ],
+      "year": 1965,
+      "readYear": 2026,
+      "pages": 605,
+      "isbn": "9780450051722",
+      "summary": "On the desert planet Arrakis, the sole source of the universe's priceless spice melange, noble House Atreides walks into a deadly imperial trap. Betrayed by rivals and cast into the deep desert, young Paul Atreides must survive giant sandworms and fulfill a prophecy that will shake the cosmos.",
+      "cover": "https://covers.openlibrary.org/b/id/11481354-L.jpg"
+    },
+    {
       "id": "educational-research",
       "title": "Educational Research",
       "author": "John W. Creswell",
@@ -856,6 +1168,28 @@ window.SHELF = {
       "cover": "https://learning.oreilly.com/library/cover/9781491953136/250w.jpg"
     },
     {
+      "id": "enders-game",
+      "title": "Ender's Game",
+      "author": "Orson Scott Card",
+      "status": "read",
+      "series": "Ender's Saga",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "military",
+        "classic"
+      ],
+      "year": 1985,
+      "readYear": 2026,
+      "pages": 349,
+      "isbn": "9780712607933",
+      "summary": "After two devastating alien invasions, Earth's military recruits brilliant children to train as future commanders aboard an orbiting Battle School. Young Andrew 'Ender' Wiggin proves a tactical prodigy, unaware that the ruthless simulations he endures carry the weight of humanity's survival.",
+      "cover": "https://covers.openlibrary.org/b/id/12996033-L.jpg"
+    },
+    {
       "id": "engaging-minds",
       "title": "Engaging Minds",
       "author": "Brent Davis, Dennis J. Sumara, Rebecca Luce-Kapler",
@@ -874,6 +1208,28 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "Brent Davis, Dennis Sumara and Rebecca Luce-Kapler explore teaching through the lens of complexity science. They examine theories of learning and what they mean for classrooms and curriculum.",
       "cover": "https://m.media-amazon.com/images/I/414HZT3PVVL.jpg"
+    },
+    {
+      "id": "eragon",
+      "title": "Eragon",
+      "author": "Christopher Paolini",
+      "status": "read",
+      "series": "The Inheritance Cycle",
+      "seriesNumber": 1,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "dragons",
+        "ya"
+      ],
+      "year": 2002,
+      "readYear": 2026,
+      "pages": 576,
+      "isbn": "9783442370108",
+      "summary": "While hunting in the Spine, farm boy Eragon finds a polished blue stone that hatches into a sapphire dragon named Saphira. Bound together by ancient magic, Eragon is swept into a rebellion against the cruel King Galbatorix and trained in the ways of the legendary Dragon Riders.",
+      "cover": "https://covers.openlibrary.org/b/id/13921600-L.jpg"
     },
     {
       "id": "everything-is-figureoutable",
@@ -1213,6 +1569,26 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Sanjay Sarma and Luke Yoquinto, both of MIT, look at the science of learning and at why education systems often ignore it. They explore how research in cognition and neuroscience could reshape how we teach.",
       "cover": "https://covers.openlibrary.org/b/olid/OL28943602M-L.jpg"
+    },
+    {
+      "id": "guided-mindfulness-meditation-series-1",
+      "title": "Guided Mindfulness Meditation Series 1",
+      "author": "Jon Kabat-Zinn",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "mindfulness",
+        "meditation",
+        "philosophy"
+      ],
+      "year": 2005,
+      "readYear": 2026,
+      "isbn": "9781591793595",
+      "format": "audio",
+      "summary": "A foundational guided audio program from Mindfulness-Based Stress Reduction pioneer Jon Kabat-Zinn. Featuring body scan, mindful yoga and sitting meditation practices, it helps listeners cultivate calm awareness, presence and resilience in everyday life.",
+      "cover": "https://covers.openlibrary.org/b/id/865072-L.jpg"
     },
     {
       "id": "happier",
@@ -1656,6 +2032,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81-k-Sp451L._SL1500_.jpg"
     },
     {
+      "id": "hypnagogic-shifters-superposition",
+      "title": "Hypnagogic Shifters - Superposition",
+      "author": "Penelope M. Fernandez",
+      "status": "read",
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "parallel-worlds",
+        "philosophy"
+      ],
+      "year": 2014,
+      "readYear": 2026,
+      "pages": 410,
+      "isbn": "9781500725235",
+      "summary": "In a near-future world shaped by consciousness experiments and hidden realities, Blaz Kruger is drawn into a collision of parallel worlds when he encounters an enigmatic entity named Cain. As perception fractures between dream states and waking life, he must uncover the truth behind human evolution.",
+      "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1406610809i/22752135.jpg"
+    },
+    {
       "id": "ice-station",
       "title": "Ice Station",
       "author": "Matthew Reilly",
@@ -1739,6 +2135,28 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/91E7Ksdy3OL._SL1500_.jpg"
     },
     {
+      "id": "inferno",
+      "title": "Inferno",
+      "author": "Dan Brown",
+      "status": "read",
+      "series": "Robert Langdon",
+      "seriesNumber": 4,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "mystery",
+        "conspiracy"
+      ],
+      "year": 2013,
+      "readYear": 2026,
+      "pages": 576,
+      "isbn": "9781400079155",
+      "summary": "Waking in a Florence hospital with amnesia and pursued by assassins, Robert Langdon teams up with doctor Sienna Brooks to decipher a deadly trail of clues hidden in Dante's Inferno. Racing across Italy and Turkey, they must stop a brilliant scientist's scheme to unleash a global plague.",
+      "cover": "https://covers.openlibrary.org/b/id/9322673-L.jpg"
+    },
+    {
       "id": "infinity-engines-book-two",
       "title": "Infinity engines Book two",
       "author": "Andrew Hastie",
@@ -1796,6 +2214,66 @@ window.SHELF = {
       "isbn": "9780593715710",
       "summary": "In Inside the Box: How Constraints Make Us Better, David Epstein challenges the conventional wisdom that absolute freedom and unlimited options are the keys to creativity and success. Instead, he argues that constraints—whether in resources, time, or boundaries—serve as crucial catalysts for innovation and cognitive breakthroughs. Epstein draws on cognitive science, business history, and personal stories to show how excessive optionality leads to decision paralysis. When we are forced to operate within set guardrails, our brains are nudged out of defaults or \"lazy\" thinking, prompting more…",
       "cover": "https://m.media-amazon.com/images/I/711pyMJsAdL._SL1500_.jpg"
+    },
+    {
+      "id": "introducing-aesthetics-a-graphic-guide",
+      "title": "Introducing Aesthetics - A Graphic Guide",
+      "author": "Christopher Kul-Want, Piero",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "aesthetics",
+        "graphic-guide"
+      ],
+      "year": 2011,
+      "readYear": 2026,
+      "pages": 176,
+      "isbn": "9781840467901",
+      "summary": "Philosopher Christopher Kul-Want and illustrator Piero trace the history of aesthetics from Plato and Kant to modernism and postmodern art. Through accessible text and lively illustrations, the guide explores beauty, taste, perception and what makes something art.",
+      "cover": "https://covers.openlibrary.org/b/id/2014498-L.jpg"
+    },
+    {
+      "id": "introducing-anthropology-a-graphic-guide",
+      "title": "Introducing Anthropology - A Graphic Guide",
+      "author": "Merryl Wyn Davies, Piero",
+      "status": "read",
+      "genres": [
+        "Social Science"
+      ],
+      "tags": [
+        "anthropology",
+        "social-science",
+        "graphic-guide"
+      ],
+      "year": 2002,
+      "readYear": 2026,
+      "pages": 176,
+      "isbn": "9781848311688",
+      "summary": "Merryl Wyn Davies and illustrator Piero trace how anthropology developed to study human cultures, beliefs, kinship and societies around the globe. Combining crisp explanations with illustrations, the book examines how the field evolved from colonial curiosity to modern self-reflection.",
+      "cover": "https://covers.openlibrary.org/b/id/7805659-L.jpg"
+    },
+    {
+      "id": "introducing-semiotics-a-graphic-guide",
+      "title": "Introducing Semiotics - A Graphic Guide",
+      "author": "Paul Cobley, Litza Jansz",
+      "status": "read",
+      "genres": [
+        "Social Science"
+      ],
+      "tags": [
+        "semiotics",
+        "philosophy",
+        "graphic-guide"
+      ],
+      "year": 1997,
+      "readYear": 2026,
+      "pages": 176,
+      "isbn": "9781840460735",
+      "summary": "Paul Cobley and illustrator Litza Jansz introduce semiotics, the study of signs, symbols and how meaning is constructed across language and culture. From Saussure and Peirce to Barthes and media theory, the graphic guide makes complex ideas clear and visual.",
+      "cover": "https://covers.openlibrary.org/b/id/922646-L.jpg"
     },
     {
       "id": "it-doesnt-have-to-be-crazy-at-work",
@@ -1871,6 +2349,28 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "A memory-training programme by Kevin Trudeau that teaches association and visualisation techniques. It claims to help readers remember names, numbers, lists and facts more easily.",
       "cover": "https://m.media-amazon.com/images/I/61B+qIzBlKL._SL1360_.jpg"
+    },
+    {
+      "id": "koban",
+      "title": "Koban",
+      "author": "Stephen W. Bennett",
+      "status": "read",
+      "series": "Koban",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "military",
+        "space-opera"
+      ],
+      "year": 2012,
+      "readYear": 2026,
+      "pages": 472,
+      "isbn": "9781479158966",
+      "summary": "After alien Krall raiders slaughter an entire human frontier colony, geneticist Lukas Thade modifies a small group of volunteers to survive on the hostile high-gravity world of Koban. Enhanced in strength and reflexes, these survivors become humanity's fierce new defenders against an empire.",
+      "cover": "https://covers.openlibrary.org/b/id/8443550-L.jpg"
     },
     {
       "id": "kolbs-learning-style-questionnaire",
@@ -1965,6 +2465,28 @@ window.SHELF = {
       "cover": "https://covers.openlibrary.org/b/olid/OL27790730M-L.jpg"
     },
     {
+      "id": "leviathan-wakes",
+      "title": "Leviathan Wakes",
+      "author": "James S.A. Corey",
+      "status": "read",
+      "series": "The Expanse",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "space-opera",
+        "thriller"
+      ],
+      "year": 2011,
+      "readYear": 2026,
+      "pages": 592,
+      "isbn": "9781549153020",
+      "summary": "Two centuries after humanity colonizes the solar system, ice hauler officer Jim Holden stumbles upon a derelict ship carrying a terrifying secret. Meanwhile, Ceres detective Joe Miller searches for a missing heiress, pulling both men into a conspiracy threatening interplanetary war.",
+      "cover": "https://covers.openlibrary.org/b/id/7314237-L.jpg"
+    },
+    {
       "id": "make-wearable-electronics",
       "title": "Make - Wearable Electronics",
       "author": "Kate Hartman",
@@ -2021,6 +2543,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/71O7agGqRUL._SL1500_.jpg"
     },
     {
+      "id": "many-lives-many-masters",
+      "title": "Many Lives, Many Masters",
+      "author": "Brian L. Weiss",
+      "status": "read",
+      "genres": [
+        "Psychology"
+      ],
+      "tags": [
+        "psychology",
+        "spirituality",
+        "memoir"
+      ],
+      "year": 1988,
+      "readYear": 2026,
+      "pages": 219,
+      "isbn": "9789576930676",
+      "summary": "Psychiatrist Brian L. Weiss recounts his astonishing clinical sessions with Catherine, a young patient suffering from severe anxiety whose hypnosis unlocked vivid memories of past lives. The experience upended his scientific skepticism and transformed his view of healing and consciousness.",
+      "cover": "https://covers.openlibrary.org/b/id/8404297-L.jpg"
+    },
+    {
       "id": "map-it",
       "title": "Map It",
       "author": "Cathy Moore",
@@ -2037,6 +2579,48 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Cathy Moore introduces action mapping, a way to design workplace training around what people need to do rather than what they need to know. The book walks through each step with examples, to avoid information dumps.",
       "cover": "https://covers.openlibrary.org/b/olid/OL30547946M-L.jpg"
+    },
+    {
+      "id": "map-of-bones",
+      "title": "Map of Bones",
+      "author": "James Rollins",
+      "status": "read",
+      "series": "Sigma Force",
+      "seriesNumber": 2,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure"
+      ],
+      "year": 2005,
+      "readYear": 2026,
+      "pages": 540,
+      "isbn": "9780061792687",
+      "summary": "During a crowded cathedral mass in Cologne, armed thieves slaughter the congregation to steal the sacred bones of the Biblical Magi. Sigma Force commander Grayson Pierce teams up with Vatican investigators to follow a centuries-old trail of alchemy, science and betrayal across Europe.",
+      "cover": "https://covers.openlibrary.org/b/id/35250-L.jpg"
+    },
+    {
+      "id": "memoirs-of-a-geisha",
+      "title": "Memoirs of a Geisha",
+      "author": "Arthur Golden",
+      "status": "read",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "fiction",
+        "historical-fiction",
+        "japan"
+      ],
+      "year": 1997,
+      "readYear": 2026,
+      "pages": 512,
+      "isbn": "9780320038426",
+      "summary": "Set in Kyoto before and after World War II, Arthur Golden's novel tells the story of Chiyo, a poor fisherman's daughter sold into a geisha house. Renamed Sayuri, she navigates fierce rivalry, strict artistry and forbidden longing in a vanishing world.",
+      "cover": "https://covers.openlibrary.org/b/id/8231782-L.jpg"
     },
     {
       "id": "micromastery",
@@ -2324,6 +2908,24 @@ window.SHELF = {
       "cover": "https://www.booksnthingswarehouse.com/wp-content/uploads/2023/04/SS28376.jpg"
     },
     {
+      "id": "practicing-the-power-of-now",
+      "title": "Practicing the Power of Now",
+      "author": "Eckhart Tolle",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "mindfulness",
+        "spirituality"
+      ],
+      "year": 2001,
+      "readYear": 2026,
+      "summary": "A concise companion to The Power of Now, distilling Eckhart Tolle's teachings into practical meditations, exercises and reflections. Designed for daily reading, it guides readers to quiet compulsive thinking and anchor their awareness in the present moment.",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/39/42/e7/3942e7b2-2a0d-8293-4f89-6307b7271de8/9781577313434.jpg/600x600bb.jpg"
+    },
+    {
       "id": "problem-solving-101",
       "title": "Problem Solving 101",
       "author": "Ken Watanabe",
@@ -2419,6 +3021,46 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/711ftPvOYBL._SL1500_.jpg"
     },
     {
+      "id": "regarding-ducks-and-universes",
+      "title": "Regarding Ducks and Universes",
+      "author": "Neve Maslakovic",
+      "status": "read",
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "mystery",
+        "parallel-worlds"
+      ],
+      "year": 2012,
+      "readYear": 2026,
+      "pages": 331,
+      "isbn": "9781935597346",
+      "summary": "Science writer Felix Sayers enjoys a quiet life of parallel-universe research until a woman claiming to be his wife from another timeline appears on his doorstep. Caught in a web of alternate realities and missing ducks, Felix must solve a witty, mind-bending mystery across universes.",
+      "cover": "https://covers.openlibrary.org/b/id/9683195-L.jpg"
+    },
+    {
+      "id": "relativity-the-special-and-the-general-theory",
+      "title": "Relativity - The Special and the General Theory",
+      "author": "Albert Einstein",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "classic"
+      ],
+      "year": 1916,
+      "readYear": 2026,
+      "pages": 86,
+      "isbn": "9798586492951",
+      "summary": "Written by Albert Einstein for readers without advanced mathematics, this classic book explains his revolutionary theories of special and general relativity. In clear, step-by-step reasoning, Einstein reshapes everyday ideas of space, time, mass, light and gravity.",
+      "cover": "https://covers.openlibrary.org/b/id/10862312-L.jpg"
+    },
+    {
       "id": "rework",
       "title": "Rework",
       "author": "Jason Fried, David Heinemeier Hansson",
@@ -2457,6 +3099,28 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "A large reference collection of short chapters on methods that cross disciplinary boundaries. It covers creative, digital and participatory approaches to research in the social sciences and humanities.",
       "cover": "https://m.media-amazon.com/images/I/81iSAkwqP4L._SL1500_.jpg"
+    },
+    {
+      "id": "sandstorm",
+      "title": "Sandstorm",
+      "author": "James Rollins",
+      "status": "read",
+      "series": "Sigma Force",
+      "seriesNumber": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure"
+      ],
+      "year": 2004,
+      "readYear": 2026,
+      "pages": 517,
+      "isbn": "9780061792731",
+      "summary": "An explosion inside the British Museum uncovers an ancient artifact pointing to a lost city buried beneath the Arabian desert. Joining a perilous expedition, Commander Painter Crowe and Sigma Force race ruthless adversaries into the Empty Quarter to seize a weapon of terrifying power.",
+      "cover": "https://covers.openlibrary.org/b/id/30714-L.jpg"
     },
     {
       "id": "scarecrow-and-the-army-of-thieves",
@@ -2503,6 +3167,26 @@ window.SHELF = {
       "isbn": "9780330513470",
       "summary": "Fifteen of the world's deadliest bounty hunters converge after a mysterious cartel places massive bounties on key targets, including U.S. Marine Captain Shane \"Scarecrow\" Schofield. Framed and outnumbered, Schofield races across the globe to survive the onslaught and stop a shadowy cabal's catastrophic plot.",
       "cover": "https://covers.openlibrary.org/b/isbn/9781742611761-L.jpg?default=false"
+    },
+    {
+      "id": "seconds",
+      "title": "Seconds",
+      "author": "Bryan Lee O'Malley",
+      "status": "read",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "graphic-novel",
+        "comics"
+      ],
+      "year": 2014,
+      "readYear": 2026,
+      "pages": 332,
+      "isbn": "9782205073560",
+      "summary": "Talented young chef Katie has a thriving restaurant, an exciting new venture and a nagging sense that her life could be better. When a mysterious house spirit offers her magical mushrooms that let her erase past mistakes, Katie's second chances spiral into hilarious, chaotic trouble.",
+      "cover": "https://covers.openlibrary.org/b/id/8993851-L.jpg"
     },
     {
       "id": "secret-of-secrets",
@@ -2600,6 +3284,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/615i7JSSShL._SL1400_.jpg"
     },
     {
+      "id": "siddhartha",
+      "title": "Siddhartha",
+      "author": "Hermann Hesse",
+      "status": "read",
+      "genres": [
+        "Fiction"
+      ],
+      "tags": [
+        "fiction",
+        "philosophy",
+        "classic"
+      ],
+      "year": 1922,
+      "readYear": 2026,
+      "pages": 139,
+      "isbn": "9781529024043",
+      "summary": "Hermann Hesse's luminous novel follows Siddhartha, a young Brahmin in ancient India who leaves home in search of enlightenment. Moving through asceticism, worldly wealth, love and quiet life as a ferryman, he learns that wisdom cannot be taught—only lived and listened for.",
+      "cover": "https://covers.openlibrary.org/b/id/6562535-L.jpg"
+    },
+    {
       "id": "silverborn-the-mystery-of-morrigan-crow",
       "title": "Silverborn - The Mystery of Morrigan Crow",
       "author": "Jessica Townsend",
@@ -2680,6 +3384,28 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "Physicist Sean Carroll argues that quantum mechanics is incomplete without the Many-Worlds interpretation. He explains why the universe may constantly branch into parallel versions, and what that means for reality and for us.",
       "cover": "https://m.media-amazon.com/images/I/810LfjqYgHL._SL1500_.jpg"
+    },
+    {
+      "id": "speaker-for-the-dead",
+      "title": "Speaker for the Dead",
+      "author": "Orson Scott Card",
+      "status": "read",
+      "series": "Ender's Saga",
+      "seriesNumber": 2,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "philosophy",
+        "classic"
+      ],
+      "year": 1986,
+      "readYear": 2026,
+      "pages": 415,
+      "isbn": "9780329142599",
+      "summary": "Three thousand years after the events of Ender's Game, Andrew Wiggin travels as a wandering Speaker for the Dead, uncovering the truth behind people's lives after they pass. Summoned to the planet Lusitania, he must unravel the mystery of an intelligent alien species before human fear triggers another genocide.",
+      "cover": "https://covers.openlibrary.org/b/id/9315123-L.jpg"
     },
     {
       "id": "stable-diffusion-book",
@@ -2836,6 +3562,26 @@ window.SHELF = {
       "cover": "https://covers.openlibrary.org/b/olid/OL921603M-L.jpg"
     },
     {
+      "id": "the-7-habits-of-highly-effective-people-personal-workbook",
+      "title": "The 7 Habits of Highly Effective People - Personal Workbook",
+      "author": "Stephen R. Covey",
+      "status": "read",
+      "genres": [
+        "Self-Help & Productivity"
+      ],
+      "tags": [
+        "self-help",
+        "productivity",
+        "habits"
+      ],
+      "year": 2003,
+      "readYear": 2026,
+      "pages": 174,
+      "isbn": "9780743250979",
+      "summary": "A hands-on companion to Stephen R. Covey's classic book, filled with self-assessments, reflection prompts and step-by-step exercises. It helps readers apply principles like proactivity, prioritization and win-win thinking to their personal and professional lives.",
+      "cover": "https://covers.openlibrary.org/b/id/473779-L.jpg"
+    },
+    {
       "id": "the-abc-murders",
       "title": "The ABC Murders",
       "author": "Agatha Christie",
@@ -2934,6 +3680,70 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "Your everyday self is struggling. But there’s another you that is ready for the challenge – your Alter Ego. When it’s time to perform, to face your fears, or to chase your goals, your alter ego can be your secret weapon. You may not yet know the exact Identity of your alter ego – it could be Wonder Woman, Muhammad Ali, or a powerful animal. But once you identify and embody this character, you’ll be able to reach your full potential.",
       "cover": "https://m.media-amazon.com/images/I/71UUS1tnmGL._SL1500_.jpg"
+    },
+    {
+      "id": "the-anomaly",
+      "title": "The Anomaly",
+      "author": "Michael Rutger",
+      "status": "read",
+      "series": "Anomaly",
+      "seriesNumber": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "sci-fi",
+        "mystery"
+      ],
+      "year": 2018,
+      "readYear": 2026,
+      "pages": 400,
+      "isbn": "9781538761861",
+      "summary": "Rogue archaeologist and web-show host Nolan Moore leads a small crew into a sealed cavern deep inside the Grand Canyon searching for a legendary, suppressed 1909 discovery. Once inside, the team finds themselves trapped alongside horrors that defy science and history.",
+      "cover": "https://covers.openlibrary.org/b/id/11241039-L.jpg"
+    },
+    {
+      "id": "the-arctic-incident",
+      "title": "The Arctic Incident",
+      "author": "Eoin Colfer",
+      "status": "read",
+      "series": "Artemis Fowl",
+      "seriesNumber": 2,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "ya",
+        "adventure"
+      ],
+      "year": 2002,
+      "readYear": 2026,
+      "pages": 320,
+      "isbn": "9780141339108",
+      "summary": "When his kidnapped father turns up alive in the clutches of the Russian mafia, young genius Artemis Fowl sets aside his rivalry with the fairy LEPrecon force to strike an uneasy alliance. Together with Captain Holly Short, he ventures into the frozen Arctic to foil a goblin rebellion.",
+      "cover": "https://covers.openlibrary.org/b/id/8231795-L.jpg"
+    },
+    {
+      "id": "the-art-of-living-vipassana-meditation",
+      "title": "The Art of Living - Vipassana Meditation",
+      "author": "William Hart, S.N. Goenka",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "meditation",
+        "vipassana"
+      ],
+      "year": 1987,
+      "readYear": 2026,
+      "pages": 167,
+      "isbn": "9780060637248",
+      "summary": "William Hart presents a clear, practical introduction to Vipassana meditation as taught by S.N. Goenka. Using everyday stories and direct instructions, the book explains how observing breath and bodily sensations leads to insight, equanimity and freedom from mental reactivity.",
+      "cover": "https://covers.openlibrary.org/b/isbn/9788188452132-L.jpg?default=false"
     },
     {
       "id": "the-art-of-seduction",
@@ -3207,6 +4017,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/A1df6SNIlYL._SL1500_.jpg"
     },
     {
+      "id": "the-elegant-universe",
+      "title": "The Elegant Universe",
+      "author": "Brian Greene",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "string-theory"
+      ],
+      "year": 1999,
+      "readYear": 2026,
+      "pages": 456,
+      "isbn": "9781446477779",
+      "summary": "Physicist Brian Greene introduces superstring theory, the bold attempt to unite Einstein's general relativity with quantum mechanics. Using everyday analogies, he explains vibrating strings, eleven dimensions and curled-up space in an accessible tour of modern physics.",
+      "cover": "https://covers.openlibrary.org/b/id/1007630-L.jpg"
+    },
+    {
       "id": "the-elephant-in-the-brain",
       "title": "The Elephant in the Brain",
       "author": "Kevin Simler, Robin Hanson",
@@ -3244,6 +4074,28 @@ window.SHELF = {
       "cover": "https://covers.openlibrary.org/b/olid/OL34962629M-L.jpg"
     },
     {
+      "id": "the-eternity-code",
+      "title": "The Eternity Code",
+      "author": "Eoin Colfer",
+      "status": "read",
+      "series": "Artemis Fowl",
+      "seriesNumber": 3,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "ya",
+        "adventure"
+      ],
+      "year": 2003,
+      "readYear": 2026,
+      "pages": 344,
+      "isbn": "9780613629461",
+      "summary": "After building a revolutionary supercomputer from stolen fairy technology, Artemis Fowl tries to strike one last deal with a ruthless American businessman—only to have the device stolen and Butler mortally wounded. Artemis must reunite with his fairy allies to pull off an impossible heist.",
+      "cover": "https://covers.openlibrary.org/b/id/12636263-L.jpg"
+    },
+    {
       "id": "the-extended-mind",
       "title": "The Extended Mind",
       "author": "Annie Murphy Paul",
@@ -3260,6 +4112,26 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Annie Murphy Paul shows how people think better by using resources beyond the brain: their bodies, physical spaces and other people. She draws on research to suggest practical ways of thinking outside the head.",
       "cover": "https://covers.openlibrary.org/b/olid/OL35293012M-L.jpg"
+    },
+    {
+      "id": "the-fabric-of-the-cosmos",
+      "title": "The Fabric of the Cosmos",
+      "author": "Brian Greene",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "cosmology"
+      ],
+      "year": 2004,
+      "readYear": 2026,
+      "pages": 592,
+      "isbn": "9780375727207",
+      "summary": "Brian Greene examines the nature of space and time, from Newton's absolute space and Einstein's spacetime to quantum entanglement and the arrow of time. With vivid metaphors, he reveals how cutting-edge physics challenges our deepest intuitions about reality.",
+      "cover": "https://covers.openlibrary.org/b/id/6650337-L.jpg"
     },
     {
       "id": "the-fellowship-of-the-ring",
@@ -3421,6 +4293,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81D-b8RQJ5L._SL1500_.jpg"
     },
     {
+      "id": "the-grand-design",
+      "title": "The Grand Design",
+      "author": "Stephen Hawking, Leonard Mlodinow",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "cosmology"
+      ],
+      "year": 2010,
+      "readYear": 2026,
+      "pages": 208,
+      "isbn": "9780553840919",
+      "summary": "Physicists Stephen Hawking and Leonard Mlodinow explore the deepest questions of existence: why there is something rather than nothing, and whether the universe needed a creator. Drawing on quantum theory and M-theory, they trace how modern physics explains our cosmos.",
+      "cover": "https://covers.openlibrary.org/b/id/6565532-L.jpg"
+    },
+    {
       "id": "the-great-zoo-of-china",
       "title": "The Great Zoo of China",
       "author": "Matthew Reilly",
@@ -3517,6 +4409,28 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "Masaru Emoto claims that human words, music and intentions change the crystals that water forms when frozen. Illustrated with photographs of ice crystals, the book presents his ideas about water, consciousness and wellbeing.",
       "cover": "https://m.media-amazon.com/images/I/81FUKQDSu8L._SL1500_.jpg"
+    },
+    {
+      "id": "the-hitchhikers-guide-to-the-galaxy",
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams",
+      "status": "read",
+      "series": "The Hitchhiker's Guide to the Galaxy",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "humor",
+        "classic"
+      ],
+      "year": 1979,
+      "readYear": 2026,
+      "pages": 216,
+      "isbn": "9788365521286",
+      "summary": "Moments before Earth is demolished to make way for a hyperspace bypass, ordinary Englishman Arthur Dent is rescued by his friend Ford Prefect—an undercover researcher for an interstellar travel guide. Together they embark on an absurd, hilarious odyssey across the universe.",
+      "cover": "https://covers.openlibrary.org/b/id/12986869-L.jpg"
     },
     {
       "id": "the-hobbit",
@@ -3655,6 +4569,90 @@ window.SHELF = {
       "isbn": "9781398617926",
       "summary": "The Learning and Development Handbook by Michelle Parry-Slater is a comprehensive resource for L&D practitioners aiming to build impactful learning solutions in modern workplaces. The book covers how to align learning strategy with business objectives, use digital tools effectively, facilitate collaborative and social learning, and design training that goes beyond traditional classroom workshops. It offers a practical look at building a continuous learning culture inside organizations.",
       "cover": "https://cdn.koganpage.com/convert/media/public/image/xxlarge_9781398617926.jpg/r[width]=1280/xxlarge_9781398617926.jpg"
+    },
+    {
+      "id": "the-lost-colony",
+      "title": "The Lost Colony",
+      "author": "Eoin Colfer",
+      "status": "read",
+      "series": "Artemis Fowl",
+      "seriesNumber": 5,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "ya",
+        "adventure"
+      ],
+      "year": 2006,
+      "readYear": 2026,
+      "pages": 385,
+      "isbn": "9781432875633",
+      "summary": "While a missing island of magic-wielding demons threatens to tear back into the human world, Artemis Fowl meets his match in Minerva Paradizo, another twelve-year-old prodigy. Racing to rescue the demon warlock No1, Artemis and Holly Short venture beyond time itself.",
+      "cover": "https://covers.openlibrary.org/b/id/12636224-L.jpg"
+    },
+    {
+      "id": "the-lost-temple",
+      "title": "The Lost Temple",
+      "author": "Tom Harper",
+      "status": "read",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "adventure",
+        "archeology"
+      ],
+      "year": 2007,
+      "readYear": 2026,
+      "pages": 377,
+      "isbn": "9781250062536",
+      "summary": "In possession of encrypted transcripts from ancient Crete pointing to a legendary 3,000-year-old treasure, disgraced ex-soldier Sam Grant becomes a target for both the CIA and the KGB. Aided by a Greek archaeologist and an Oxford scholar, Grant enters a deadly race against ruthless killers.",
+      "cover": "https://covers.openlibrary.org/b/id/2319789-L.jpg"
+    },
+    {
+      "id": "the-martian",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "status": "read",
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "space",
+        "survival"
+      ],
+      "year": 2011,
+      "readYear": 2026,
+      "pages": 407,
+      "isbn": "9786155514142",
+      "summary": "Six days into a mission on Mars, a violent dust storm forces the crew to abort, leaving astronaut Mark Watney stranded and presumed dead. With no way to signal Earth and dwindling supplies, Mark draws on ingenuity, engineering and sheer stubbornness to stay alive on a hostile planet.",
+      "cover": "assets/covers/the-martian.jpg"
+    },
+    {
+      "id": "the-maze-runner",
+      "title": "The Maze Runner",
+      "author": "James Dashner",
+      "status": "read",
+      "series": "The Maze Runner",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "dystopian",
+        "ya"
+      ],
+      "year": 2009,
+      "readYear": 2026,
+      "pages": 375,
+      "isbn": "9780385385206",
+      "summary": "Waking up in a rising metal elevator with no memory beyond his first name, Thomas finds himself in the Glade—a walled community of boys surrounded by a shifting, deadly Maze. When the first girl arrives with a cryptic warning, Thomas joins the Runners to unlock the Maze's secret.",
+      "cover": "https://covers.openlibrary.org/b/id/10464801-L.jpg"
     },
     {
       "id": "the-memory-palace",
@@ -3871,6 +4869,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81R9OsL6HwL._SL1500_.jpg"
     },
     {
+      "id": "the-myth-of-freedom-and-the-way-of-meditation",
+      "title": "The Myth of Freedom and the Way of Meditation",
+      "author": "Chögyam Trungpa",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "buddhism",
+        "meditation"
+      ],
+      "year": 1976,
+      "readYear": 2026,
+      "pages": 176,
+      "isbn": "9780877730842",
+      "summary": "Tibetan Buddhist teacher Chögyam Trungpa challenges conventional notions of spiritual freedom as mere self-indulgence. Drawing on meditation practice, he explores how letting go of ego and sitting honestly with experience opens the door to genuine clarity and compassion.",
+      "cover": "https://covers.openlibrary.org/b/id/671223-L.jpg"
+    },
+    {
       "id": "the-one-impossible-labyrinth",
       "title": "The One Impossible Labyrinth",
       "author": "Matthew Reilly",
@@ -3892,6 +4910,28 @@ window.SHELF = {
       "isbn": "9781760987879",
       "summary": "In the explosive finale of the Jack West Jr. saga, the ancient forces behind the Omega Event close in on victory, and Jack faces the ultimate test inside an impossible, deadly labyrinth. With humanity's survival on the line, he and his remaining allies must solve the final riddle and end the threat once and for all.",
       "cover": "https://matthewreilly.com/wp-content/uploads/2023/05/9781760987398-667x1024.jpg"
+    },
+    {
+      "id": "the-opal-deception",
+      "title": "The Opal Deception",
+      "author": "Eoin Colfer",
+      "status": "read",
+      "series": "Artemis Fowl",
+      "seriesNumber": 4,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "ya",
+        "adventure"
+      ],
+      "year": 2005,
+      "readYear": 2026,
+      "pages": 352,
+      "isbn": "9780141381640",
+      "summary": "Evil pixie genius Opal Koboi escapes imprisonment determined to destroy the human world and ruin everyone who thwarted her, starting with Artemis Fowl. With his memories of the fairy world wiped clean, Artemis must rediscover his hidden past to stop Opal's plot.",
+      "cover": "https://covers.openlibrary.org/b/id/12636364-L.jpg"
     },
     {
       "id": "the-owners-manual-for-brain",
@@ -3936,6 +4976,46 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81Q70jA+1AL._SL1500_.jpg"
     },
     {
+      "id": "the-power-of-your-subconscious-mind",
+      "title": "The Power of Your Subconscious Mind",
+      "author": "Joseph Murphy",
+      "status": "read",
+      "genres": [
+        "Self-Help & Productivity"
+      ],
+      "tags": [
+        "self-help",
+        "psychology",
+        "mindset"
+      ],
+      "year": 1963,
+      "readYear": 2026,
+      "pages": 222,
+      "isbn": "9781638233657",
+      "summary": "Joseph Murphy argues that the subconscious mind shapes health, wealth and daily habits by acting on whatever beliefs we impress upon it. Combining case stories with practical mental techniques, he explains how visualization and calm repetition can reprogram limiting patterns.",
+      "cover": "https://covers.openlibrary.org/b/id/6553019-L.jpg"
+    },
+    {
+      "id": "the-power",
+      "title": "The Power",
+      "author": "Rhonda Byrne",
+      "status": "read",
+      "genres": [
+        "Self-Help & Productivity"
+      ],
+      "tags": [
+        "self-help",
+        "spirituality",
+        "mindset"
+      ],
+      "year": 2010,
+      "readYear": 2026,
+      "pages": 272,
+      "isbn": "9781439181782",
+      "summary": "In this follow-up to The Secret, Rhonda Byrne focuses on love as the central force shaping health, relationships, money and happiness. She outlines practical mindset shifts and daily gratitude practices aimed at aligning thoughts and feelings with positive outcomes.",
+      "cover": "https://covers.openlibrary.org/b/id/12318529-L.jpg"
+    },
+    {
       "id": "the-proximity-principle",
       "title": "The Proximity Principle",
       "author": "Ken Coleman",
@@ -3952,6 +5032,26 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Career coach Ken Coleman argues that people find work they love by getting close to the right people and places. He explains how to build relationships and take small steps toward a meaningful career.",
       "cover": "https://covers.openlibrary.org/b/olid/OL27051985M-L.jpg"
+    },
+    {
+      "id": "the-quiet-mind",
+      "title": "The Quiet Mind",
+      "author": "John E. Coleman",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "meditation",
+        "vipassana"
+      ],
+      "year": 1971,
+      "readYear": 2026,
+      "pages": 221,
+      "isbn": "9781928706069",
+      "summary": "Former CIA operative John E. Coleman recounts his restless spiritual search across Asia during the Cold War, leading him from intellectual skepticism to Vipassana meditation under teacher Sayagyi U Ba Khin in Burma. A candid memoir of inner transformation.",
+      "cover": "https://covers.openlibrary.org/b/id/952845-L.jpg"
     },
     {
       "id": "the-return-of-the-king",
@@ -3991,6 +5091,28 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Private Detective Cormoran Strike is contacted by a worried father whose son, Will, has gone to join a religious cult in the depths of the Norfolk countryside. The Universal Humanitarian Church (UHC) is, on the surface, a peace-loving organization that campaigns for a better world. Yet Strike discovers that beneath the surface there are deeply sinister undertones, and unexplained deaths. In order to try to rescue Will, Strike’s business partner, Robin Ellacott, decides to infiltrate the cult, and she travels to Norfolk to live incognito amongst its members. But as she journeys deeper into…",
       "cover": "https://m.media-amazon.com/images/I/818qyOxgVCL._SL1500_.jpg"
+    },
+    {
+      "id": "the-scorch-trials",
+      "title": "The Scorch Trials",
+      "author": "James Dashner",
+      "status": "read",
+      "series": "The Maze Runner",
+      "seriesNumber": 2,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "dystopian",
+        "ya"
+      ],
+      "year": 2010,
+      "readYear": 2026,
+      "pages": 372,
+      "isbn": "9781909489417",
+      "summary": "Having escaped the Maze, Thomas and the surviving Gladers discover their ordeal was only Phase One of WICKED's brutal experiment. Cast out into the Scorch—a sun-baked wasteland ravaged by solar flares and the Flare virus—they have two weeks to cross a ruined city and survive.",
+      "cover": "https://covers.openlibrary.org/b/id/8414866-L.jpg"
     },
     {
       "id": "the-secret-lives-of-colour",
@@ -4033,6 +5155,26 @@ window.SHELF = {
       "cover": "https://matthewreilly.com/wp-content/uploads/2018/12/9781760559076-665x1024.jpg"
     },
     {
+      "id": "the-secrets-of-the-power-of-intention",
+      "title": "The Secrets of the Power of Intention",
+      "author": "Wayne W. Dyer",
+      "status": "read",
+      "genres": [
+        "Self-Help & Productivity"
+      ],
+      "tags": [
+        "self-help",
+        "spirituality",
+        "mindfulness"
+      ],
+      "year": 2005,
+      "readYear": 2026,
+      "pages": 6,
+      "isbn": "9781401903114",
+      "summary": "Wayne W. Dyer distills his teachings on intention not merely as willpower, but as a creative, purposeful energy we align with through kindness, gratitude and detachment from ego. Filled with stories and practices, it offers a guide to living with clarity and purpose.",
+      "cover": "https://covers.openlibrary.org/b/id/1730688-L.jpg"
+    },
+    {
       "id": "the-shadows-of-kensington-gore",
       "title": "The Shadows of Kensington Gore",
       "author": "Ross Montgomery",
@@ -4072,6 +5214,26 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "Heidi Hanna offers a brain-based approach to staying sharp under stress. She covers nutrition, movement, rest and mindset as ways to build mental energy and resilience at work.",
       "cover": "https://m.media-amazon.com/images/I/51s4VPoyS2L.jpg"
+    },
+    {
+      "id": "the-sign",
+      "title": "The Sign",
+      "author": "Raymond Khoury",
+      "status": "read",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "mystery",
+        "suspense"
+      ],
+      "year": 2009,
+      "readYear": 2026,
+      "pages": 464,
+      "isbn": "9780451227560",
+      "summary": "When a blinding, mysterious light resembling a cross appears in the skies above Antarctica, the world's nations spiral into religious fervor and political chaos. Journalist Matt Sherwood and researcher Paula Ramirez race to uncover whether the phenomenon is divine—or a deadly man-made plot.",
+      "cover": "https://covers.openlibrary.org/b/id/10437041-L.jpg"
     },
     {
       "id": "the-silkworm",
@@ -4178,6 +5340,26 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/51S94Dzk4kS._SL1000_.jpg"
     },
     {
+      "id": "the-talent-code",
+      "title": "The Talent Code",
+      "author": "Daniel Coyle",
+      "status": "read",
+      "genres": [
+        "Self-Help & Productivity"
+      ],
+      "tags": [
+        "self-help",
+        "learning",
+        "psychology"
+      ],
+      "year": 2009,
+      "readYear": 2026,
+      "pages": 256,
+      "isbn": "9780099519850",
+      "summary": "Journalist Daniel Coyle investigates the neuroscience of world-class skill, visiting talent hotbeds from Russian tennis courts to Brazilian soccer fields. He reveals how deep practice, ignition and master coaching build myelin in the brain to unlock extraordinary ability.",
+      "cover": "https://covers.openlibrary.org/b/id/11948223-L.jpg"
+    },
+    {
       "id": "the-tales-of-beedle-the-bard",
       "title": "The Tales of Beedle The Bard",
       "author": "J.K. Rowling",
@@ -4220,6 +5402,29 @@ window.SHELF = {
       "isbn": "9781409167167",
       "summary": "Marked for death after disrupting the Great Games, Jack West Jr. becomes the most hunted man on Earth as ancient powers unleash a global manhunt. To protect his adopted daughter Lily and halt an apocalyptic ritual, he must locate the three hidden cities of Thule, Ra and Atlantis before his enemies do.",
       "cover": "https://matthewreilly.com/wp-content/uploads/2021/07/9781760981969-667x1024.jpg"
+    },
+    {
+      "id": "the-tomb-of-hercules",
+      "title": "The Tomb of Hercules",
+      "author": "Andy McDermott",
+      "status": "read",
+      "series": "Wilde/Chase",
+      "seriesNumber": 2,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "archeology"
+      ],
+      "year": 2008,
+      "readYear": 2026,
+      "pages": 508,
+      "isbn": "9780755339150",
+      "summary": "After a devastating tragedy upends his life, ex-SAS bodyguard Eddie Chase teams up again with archaeologist Nina Wilde when a clue emerges pointing to the mythical Tomb of Hercules. Racing murderous mercenaries across Europe and Africa, they hunt an artifact tied to a global conspiracy.",
+      "cover": "https://covers.openlibrary.org/b/id/8023498-L.jpg"
     },
     {
       "id": "the-tournament",
@@ -4306,6 +5511,26 @@ window.SHELF = {
       "isbn": "9780316386821",
       "summary": "On the day he is forced into early retirement from the Mumbai police force due to health issues, Inspector Ashwin Chopra unexpectedly inherits a baby elephant named Ganesha. Refusing to step away from his duty, Chopra investigates the suspicious drowning of a poor young boy that his former colleagues dismissed. Exploring both the glitz of Mumbai high society and the perils of its underworld, Chopra sets out to solve the crime with his unexpected and loyal pachyderm sidekick.",
       "cover": "https://covers.openlibrary.org/b/id/10098969-L.jpg"
+    },
+    {
+      "id": "the-universe-in-a-nutshell",
+      "title": "The Universe in a Nutshell",
+      "author": "Stephen Hawking",
+      "status": "read",
+      "genres": [
+        "Science"
+      ],
+      "tags": [
+        "science",
+        "physics",
+        "cosmology"
+      ],
+      "year": 2001,
+      "readYear": 2026,
+      "pages": 224,
+      "isbn": "9787535734334",
+      "summary": "Building on A Brief History of Time, Stephen Hawking offers an illustrated guide to breakthroughs in theoretical physics. In clear, witty prose, he explores quantum mechanics, black holes, time travel, brane worlds and the search for a unified theory of everything.",
+      "cover": "https://covers.openlibrary.org/b/id/8673699-L.jpg"
     },
     {
       "id": "the-virtue-of-selfishness",
@@ -4440,6 +5665,28 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "Marc Stickdorn and Jakob Schneider's introduction to service design. Contributors explain its principles, tools and case studies, from customer journey maps to service blueprints.",
       "cover": "https://m.media-amazon.com/images/I/61UNxMT6OjL._SL1024_.jpg"
+    },
+    {
+      "id": "timeriders",
+      "title": "TimeRiders",
+      "author": "Alex Scarrow",
+      "status": "read",
+      "series": "TimeRiders",
+      "seriesNumber": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "time-travel",
+        "ya"
+      ],
+      "year": 2010,
+      "readYear": 2026,
+      "pages": 432,
+      "isbn": "9780141326924",
+      "summary": "Recruited moments before their deaths in different eras, teenagers Liam, Maddy and Sal operate from a secret bubble in New York to stop rogue travelers from rewriting history. When an altered timeline turns the modern world into an apocalypse, the trio must repair the past.",
+      "cover": "https://covers.openlibrary.org/b/id/10616625-L.jpg"
     },
     {
       "id": "tiny-experiments-how-to-live-freely-in-a-goal-obsessed-world",
@@ -4701,6 +5948,26 @@ window.SHELF = {
       "cover": "https://covers.openlibrary.org/b/isbn/9780316435406-L.jpg"
     },
     {
+      "id": "who-am-i-the-teachings-of-bhagavan-sri-ramana-maharshi",
+      "title": "Who Am I - The Teachings of Bhagavan Sri Ramana Maharshi",
+      "author": "Ramana Maharshi",
+      "status": "read",
+      "genres": [
+        "Philosophy"
+      ],
+      "tags": [
+        "philosophy",
+        "spirituality",
+        "advaita"
+      ],
+      "year": 1923,
+      "readYear": 2026,
+      "pages": 15,
+      "isbn": "9780957462755",
+      "summary": "A concise collection of twenty-eight questions and answers recording the foundational teachings of Indian sage Ramana Maharshi. Through direct self-inquiry—asking 'Who am I?'—the booklet points seekers toward inner stillness and the nature of true awareness.",
+      "cover": "https://covers.openlibrary.org/b/id/10197848-L.jpg"
+    },
+    {
       "id": "who-not-how",
       "title": "Who Not How",
       "author": "Dan Sullivan, Benjamin Hardy",
@@ -4772,6 +6039,28 @@ window.SHELF = {
       "cover": "https://covers.openlibrary.org/b/olid/OL34161954M-L.jpg"
     },
     {
+      "id": "wizards-first-rule",
+      "title": "Wizard's First Rule",
+      "author": "Terry Goodkind",
+      "status": "read",
+      "series": "Sword of Truth",
+      "seriesNumber": 1,
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "epic-fantasy",
+        "magic"
+      ],
+      "year": 1994,
+      "readYear": 2026,
+      "pages": 595,
+      "isbn": "9781857982312",
+      "summary": "Woods guide Richard Cypher's quiet life shatters after his father is murdered and he rescues Kahlan Amnell, a mysterious woman fleeing deadly assassins. Thrust into a conflict against the tyrant Darken Rahl, Richard is named the Seeker of Truth and must master ancient magic.",
+      "cover": "https://covers.openlibrary.org/b/id/1005963-L.jpg"
+    },
+    {
       "id": "work-simply",
       "title": "Work Simply",
       "author": "Carson Tate",
@@ -4831,6 +6120,28 @@ window.SHELF = {
       "cover": "https://images-na.ssl-images-amazon.com/images/P/0316508926.01.LZZZZZZZ.jpg"
     },
     {
+      "id": "xenocide",
+      "title": "Xenocide",
+      "author": "Orson Scott Card",
+      "status": "read",
+      "series": "Ender's Saga",
+      "seriesNumber": 3,
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "philosophy",
+        "space"
+      ],
+      "year": 1991,
+      "readYear": 2026,
+      "pages": 569,
+      "isbn": "9781559271615",
+      "summary": "With Starways Congress dispatching a fleet armed with a planet-destroying weapon toward Lusitania, Ender Wiggin and his family race to stop total annihilation. Caught between a deadly virus, a sentient artificial intelligence and three distinct species, they must find a miracle in the fabric of space.",
+      "cover": "https://covers.openlibrary.org/b/id/10564838-L.jpg"
+    },
+    {
       "id": "you-can-heal-your-life",
       "title": "You Can Heal your Life",
       "author": "Louise Hay",
@@ -4871,6 +6182,26 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Seventeen-year-old Julie Clarke is devastated after her boyfriend Sam Obayashi is killed in a car accident on his way to pick her up. Unable to cope, Julie skips Sam's funeral, discards his belongings, and tries to erase every reminder of him. One night, desperate to hear his voice, she calls Sam's cell phone expecting voicemail — but Sam picks up. Sam speaks to her from somewhere beyond, though neither can explain how or why the connection exists. Julie clings to these calls, falling in love with him all over again, while keeping the miraculous connection a secret from friends and family.…",
       "cover": "https://m.media-amazon.com/images/I/81Vr8bJrqBL._SL1500_.jpg"
+    },
+    {
+      "id": "zero-to-one",
+      "title": "Zero to One",
+      "author": "Peter Thiel, Blake Masters",
+      "status": "read",
+      "genres": [
+        "Business"
+      ],
+      "tags": [
+        "business",
+        "startups",
+        "entrepreneurship"
+      ],
+      "year": 2014,
+      "readYear": 2026,
+      "pages": 239,
+      "isbn": "9780553418286",
+      "summary": "Entrepreneur and investor Peter Thiel argues that true innovation comes not from copying existing businesses, but from creating something radically new—going from zero to one. Drawing on Stanford lectures with Blake Masters, he explores monopolies, secrets, contrarian thinking and startup strategy.",
+      "cover": "https://covers.openlibrary.org/b/id/9002334-L.jpg"
     }
   ]
 };
