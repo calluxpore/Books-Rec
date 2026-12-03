@@ -315,6 +315,29 @@ window.SHELF = {
       "cover": "https://images2.penguinrandomhouse.com/smedia/9780812979688"
     },
     {
+      "id": "area-7",
+      "title": "Area 7",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Scarecrow",
+      "seriesNumber": 2,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "military",
+        "scarecrow"
+      ],
+      "year": 2001,
+      "readYear": 2026,
+      "pages": 550,
+      "isbn": "9780330513418",
+      "summary": "During a secret presidential visit to Area 7, a top-secret underground military base in the Utah desert, rogue forces seize control and rig nuclear weapons to detonate across America if the President dies. Marine Captain Shane \"Scarecrow\" Schofield must escort the President through a subterranean gauntlet of deadly traps, bioweapons and traitors.",
+      "cover": "https://covers.openlibrary.org/b/isbn/9780330513418-L.jpg?default=false"
+    },
+    {
       "id": "at-bertrams-hotel",
       "title": "At Bertram's Hotel",
       "author": "Agatha Christie",
@@ -1412,6 +1435,29 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81Blnym+TNL._SL1500_.jpg"
     },
     {
+      "id": "hell-island",
+      "title": "Hell Island",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Scarecrow",
+      "seriesNumber": 3.5,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "military",
+        "scarecrow"
+      ],
+      "year": 2005,
+      "readYear": 2026,
+      "pages": 128,
+      "isbn": "9780330423434",
+      "summary": "Dispatched to a desolate mid-Pacific island formerly used for classified military weapons testing, Shane \"Scarecrow\" Schofield and his Marines expect a routine reconnaissance mission. Instead, they find themselves trapped on a killing ground stalked by terrifying, genetically engineered adversaries.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/9781742612003-195x300.jpg"
+    },
+    {
       "id": "hercule-poirots-silent-night-by-sophie-hannah",
       "title": "Hercule Poirot's Silent Night by Sophie Hannah",
       "author": "Sophie Hannah",
@@ -1608,6 +1654,29 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "Archaeologist Nina Wilde believes she can find the lost city of Atlantis and teams up with ex-SAS bodyguard Eddie Chase. Their race around the world puts them against a powerful foundation that wants the secret buried.",
       "cover": "https://m.media-amazon.com/images/I/81-k-Sp451L._SL1500_.jpg"
+    },
+    {
+      "id": "ice-station",
+      "title": "Ice Station",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Scarecrow",
+      "seriesNumber": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "military",
+        "scarecrow"
+      ],
+      "year": 1998,
+      "readYear": 2026,
+      "pages": 541,
+      "isbn": "9780330360890",
+      "summary": "At a remote American research base in Antarctica, divers uncover an inexplicable metallic object buried deep beneath the ice. U.S. Marine Captain Shane \"Scarecrow\" Schofield and his Recon unit are sent to secure the discovery, only to be besieged by rival special forces determined to claim it at any cost.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/9781742611747-195x300.jpg"
     },
     {
       "id": "ikigai",
@@ -2390,6 +2459,52 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81iSAkwqP4L._SL1500_.jpg"
     },
     {
+      "id": "scarecrow-and-the-army-of-thieves",
+      "title": "Scarecrow and the Army of Thieves",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Scarecrow",
+      "seriesNumber": 4,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "military",
+        "scarecrow"
+      ],
+      "year": 2011,
+      "readYear": 2026,
+      "pages": 576,
+      "isbn": "9781742610283",
+      "summary": "Inside a derelict Soviet weapons facility in the frozen Arctic, a ruthless coalition calling itself the Army of Thieves activates an apocalyptic superweapon capable of setting Earth's atmosphere ablaze. Held captive at the base, Shane \"Scarecrow\" Schofield must break free and lead a desperate assault before the countdown hits zero.",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781742611310-L.jpg?default=false"
+    },
+    {
+      "id": "scarecrow",
+      "title": "Scarecrow",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Scarecrow",
+      "seriesNumber": 3,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "military",
+        "scarecrow"
+      ],
+      "year": 2003,
+      "readYear": 2026,
+      "pages": 544,
+      "isbn": "9780330513470",
+      "summary": "Fifteen of the world's deadliest bounty hunters converge after a mysterious cartel places massive bounties on key targets, including U.S. Marine Captain Shane \"Scarecrow\" Schofield. Framed and outnumbered, Schofield races across the globe to survive the onslaught and stop a shadowy cabal's catastrophic plot.",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781742611761-L.jpg?default=false"
+    },
+    {
       "id": "secret-of-secrets",
       "title": "Secret of Secrets",
       "author": "Dan Brown",
@@ -2439,6 +2554,29 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "A guide to planning effective training and teaching sessions. It covers setting objectives, structuring content, choosing activities and evaluating learning.",
       "cover": "https://i.pinimg.com/736x/27/e8/50/27e8504f0d6560532f82a722714f62e0.jpg"
+    },
+    {
+      "id": "seven-ancient-wonders",
+      "title": "Seven Ancient Wonders",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Jack West Jr.",
+      "seriesNumber": 1,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "jack-west"
+      ],
+      "year": 2005,
+      "readYear": 2026,
+      "pages": 528,
+      "isbn": "9780330426572",
+      "summary": "Every 4,500 years, a rare solar event threatens to scorch the Earth unless the legendary golden Capstone is placed atop the Great Pyramid of Giza. Australian soldier and archaeologist Jack West Jr. leads a small-nation coalition in a breakneck race against rival superpowers to recover its seven pieces from the ancient world's deadliest traps.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2021/07/9781760981921-667x1024.jpg"
     },
     {
       "id": "show-your-work",
@@ -2620,6 +2758,27 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "A guide from the University of Calgary's Taylor Institute on writing a teaching philosophy statement and assembling a teaching dossier, with prompts, examples and advice for documenting teaching practice.",
       "cover": "https://taylorinstitute.ucalgary.ca/sites/default/files/styles/ucws_image_desktop/public/2023-12/MicrosoftTeams-image%20%287%29.webp?itok=BkgxumeQ"
+    },
+    {
+      "id": "temple",
+      "title": "Temple",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "archeology"
+      ],
+      "year": 1999,
+      "readYear": 2026,
+      "pages": 689,
+      "isbn": "9780330362146",
+      "summary": "Linguistic professor William Race is recruited by the U.S. military to translate a 16th-century manuscript leading to a legendary Incan idol carved from a devastatingly radioactive meteoric stone. Racing ruthless mercenaries into the Peruvian jungle, his expedition mirrors the perilous journey of a Spanish monk four centuries earlier.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/9781742611723-196x300.jpg"
     },
     {
       "id": "ten-types-of-innovation",
@@ -3010,6 +3169,27 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81Jlyd43wrL._SL1500_.jpg"
     },
     {
+      "id": "the-detective",
+      "title": "The Detective",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "genres": [
+        "Mystery"
+      ],
+      "tags": [
+        "mystery",
+        "thriller",
+        "detective",
+        "crime"
+      ],
+      "year": 2025,
+      "readYear": 2026,
+      "pages": 384,
+      "isbn": "9781761260773",
+      "summary": "For 150 years, women have vanished across the American South, and every investigator who looked into the pattern—stretching back to 1877—disappeared as well. Brilliant, unconventional private detective Sam Speedman takes on the centuries-old cold case and uncovers a sinister modern conspiracy far darker than anyone imagined.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2025/06/9781761260773-1.jpg"
+    },
+    {
       "id": "the-dig",
       "title": "The Dig",
       "author": "Michael Siemsen",
@@ -3099,6 +3279,52 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "\"The Fellowship of the Ring\" is the first volume of J.R.R. Tolkien's epic novel, The Lord of the Rings. The story begins 60 years after the events of The Hobbit, with Bilbo Baggins entrusting a powerful ring to his nephew, Frodo Baggins. Bilbo's wizard friend, Gandalf, discovers that this is no ordinary ring, but the One Ring, an instrument of immense evil forged by the Dark Lord Sauron to control Middle-earth. Frodo, accompanied by his loyal gardener Samwise Gamgee, and cousins Merry Brandybuck and Pippin Took, embarks on a perilous journey from the Shire to Rivendell, an Elven…",
       "cover": "https://m.media-amazon.com/images/I/81WSM7Amj3L._SL1500_.jpg"
+    },
+    {
+      "id": "the-five-greatest-warriors",
+      "title": "The Five Greatest Warriors",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Jack West Jr.",
+      "seriesNumber": 3,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "jack-west"
+      ],
+      "year": 2009,
+      "readYear": 2026,
+      "pages": 451,
+      "isbn": "9781405039338",
+      "summary": "With the world on the brink of destruction, Jack West Jr. must rebuild the Machine before the final countdown expires, following clues left by five of history's greatest warriors. From Easter Island to Japan and ancient European strongholds, his battered team faces overwhelming odds in the climax of the original trilogy.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2021/07/9781760981945-667x1024.jpg"
+    },
+    {
+      "id": "the-four-legendary-kingdoms",
+      "title": "The Four Legendary Kingdoms",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Jack West Jr.",
+      "seriesNumber": 4,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "jack-west"
+      ],
+      "year": 2016,
+      "readYear": 2026,
+      "pages": 432,
+      "isbn": "9781743534953",
+      "summary": "Pulled out of quiet retirement, Jack West Jr. is abducted and forced into the Great Games, a brutal underground tournament where champions of four secret royal houses fight to stave off global cataclysm. Cut off from his allies, Jack must survive lethal arenas and uncover who truly controls the Games.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2021/07/9781760981952-667x1024.jpg"
     },
     {
       "id": "the-fovea-experiments",
@@ -3193,6 +3419,27 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "\"The Girl in Room 105\" by Chetan Bhagat is a murder mystery and thriller. The story revolves around Keshav Rajpurohit, an IIT graduate and coaching class tutor, who is still obsessed with his ex-girlfriend, Zara Lone. Despite their breakup four years prior due to religious differences (Zara is a Kashmiri Muslim, and Keshav's family is traditional Hindu), Keshav continues to stalk her. On the eve of Zara's birthday, she unexpectedly messages Keshav and invites him to her hostel room, Room 105. When Keshav arrives, he finds Zara murdered. The narrative then follows Keshav, aided by his best…",
       "cover": "https://m.media-amazon.com/images/I/81D-b8RQJ5L._SL1500_.jpg"
+    },
+    {
+      "id": "the-great-zoo-of-china",
+      "title": "The Great Zoo of China",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "dragons",
+        "adventure"
+      ],
+      "year": 2014,
+      "readYear": 2026,
+      "pages": 515,
+      "isbn": "9781743533314",
+      "summary": "For forty years, the Chinese government has secretly constructed an astonishing wildlife park in the remote mountains, and American reptile expert CJ Cameron is invited to preview its extraordinary secret attraction: living, fire-breathing dragons. When the park's security systems fail and the dragons break loose, CJ must fight to survive a night of chaos.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/9781743533314.jpg"
     },
     {
       "id": "the-gun-debate",
@@ -3624,6 +3871,29 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/81R9OsL6HwL._SL1500_.jpg"
     },
     {
+      "id": "the-one-impossible-labyrinth",
+      "title": "The One Impossible Labyrinth",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Jack West Jr.",
+      "seriesNumber": 7,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "jack-west"
+      ],
+      "year": 2021,
+      "readYear": 2026,
+      "pages": 432,
+      "isbn": "9781760987879",
+      "summary": "In the explosive finale of the Jack West Jr. saga, the ancient forces behind the Omega Event close in on victory, and Jack faces the ultimate test inside an impossible, deadly labyrinth. With humanity's survival on the line, he and his remaining allies must solve the final riddle and end the threat once and for all.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2023/05/9781760987398-667x1024.jpg"
+    },
+    {
       "id": "the-owners-manual-for-brain",
       "title": "The Owners manual for Brain",
       "author": "Pierce J. Howard",
@@ -3742,6 +4012,27 @@ window.SHELF = {
       "cover": "https://m.media-amazon.com/images/I/61Nyx49JzXL._SL1500_.jpg"
     },
     {
+      "id": "the-secret-runners-of-new-york",
+      "title": "The Secret Runners of New York",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "genres": [
+        "Science Fiction"
+      ],
+      "tags": [
+        "sci-fi",
+        "thriller",
+        "time-travel",
+        "ya"
+      ],
+      "year": 2019,
+      "readYear": 2026,
+      "pages": 352,
+      "isbn": "9781760559076",
+      "summary": "Newly arrived in Manhattan, teenager Skye Rogers is invited into the Secret Runners—an elite clique of wealthy teens who have discovered a hidden portal beneath Central Park leading into a ruined future New York. As the apocalypse looms closer in the present day, Skye realises the group's secret carries lethal stakes.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2018/12/9781760559076-665x1024.jpg"
+    },
+    {
       "id": "the-shadows-of-kensington-gore",
       "title": "The Shadows of Kensington Gore",
       "author": "Ross Montgomery",
@@ -3801,6 +4092,29 @@ window.SHELF = {
       "readYear": 2026,
       "summary": "When novelist Owen Quine goes missing, his wife calls in private detective Cormoran Strike. At first, Mrs. Quine just thinks her husband has gone off by himself for a few days—as he has done before—and she wants Strike to find him and bring him home. But as Strike investigates, it becomes clear that there is more to Quine’s disappearance than his wife realizes. The novelist has just completed a manuscript featuring poisonous pen-portraits of almost everyone he knows. If the novel were published, it would ruin lives—meaning there are a lot of people who might want to silence him.",
       "cover": "https://m.media-amazon.com/images/I/71EdXGDsgJL._SL1000_.jpg"
+    },
+    {
+      "id": "the-six-sacred-stones",
+      "title": "The Six Sacred Stones",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Jack West Jr.",
+      "seriesNumber": 2,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "jack-west"
+      ],
+      "year": 2007,
+      "readYear": 2026,
+      "pages": 506,
+      "isbn": "9781405038164",
+      "summary": "Having averted the solar catastrophe, Jack West Jr. learns of an even deadlier ancient deadline and sets out to find the Six Sacred Stones needed to rebuild the legendary Machine. Pursued across deserts, jungles and hidden temples by ruthless enemies, he must race against time while confronting a shocking betrayal.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2021/07/9781760981938-667x1024.jpg"
     },
     {
       "id": "the-story-of-cybernetics",
@@ -3883,6 +4197,73 @@ window.SHELF = {
       "pages": 128,
       "summary": "\"The Tales of Beedle the Bard\" is a collection of stories written for young wizards and witches. They have been popular bedtime reading in wizarding households for centuries. This edition includes a translation from the original runes by Hermione Granger and is accompanied by notes and commentary by Albus Dumbledore. The collection includes five stories: \"The Wizard and the Hopping Pot\", \"The Fountain of Fair Fortune\", \"The Warlock's Hairy Heart\", \"Babbitty Rabbitty and her Cackling Stump\", and \"The Tale of the Three Brothers\".",
       "cover": "https://www.harrypotter.com/_next/image?url=%2Fimages%2Fproducts%2Fbooks%2FUK%2Frectangle-13.jpg&w=1320&q=75"
+    },
+    {
+      "id": "the-three-secret-cities",
+      "title": "The Three Secret Cities",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Jack West Jr.",
+      "seriesNumber": 5,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "jack-west"
+      ],
+      "year": 2018,
+      "readYear": 2026,
+      "pages": 448,
+      "isbn": "9781409167167",
+      "summary": "Marked for death after disrupting the Great Games, Jack West Jr. becomes the most hunted man on Earth as ancient powers unleash a global manhunt. To protect his adopted daughter Lily and halt an apocalyptic ritual, he must locate the three hidden cities of Thule, Ra and Atlantis before his enemies do.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2021/07/9781760981969-667x1024.jpg"
+    },
+    {
+      "id": "the-tournament",
+      "title": "The Tournament",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "historical-fiction",
+        "mystery",
+        "chess"
+      ],
+      "year": 2013,
+      "readYear": 2026,
+      "pages": 432,
+      "isbn": "9781742612393",
+      "summary": "In 1546, the Ottoman Sultan invites the greatest minds of Europe and Asia to Constantinople for a secret grand chess tournament, attended by English scholar Roger Ascham and his brilliant young pupil, Princess Elizabeth. When brutal murders erupt inside the palace, Roger and Elizabeth must unravel a deadly court conspiracy to survive.",
+      "cover": "https://covers.openlibrary.org/b/isbn/9781742612393-L.jpg?default=false"
+    },
+    {
+      "id": "the-two-lost-mountains",
+      "title": "The Two Lost Mountains",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "series": "Jack West Jr.",
+      "seriesNumber": 6,
+      "genres": [
+        "Thriller"
+      ],
+      "tags": [
+        "thriller",
+        "action",
+        "adventure",
+        "jack-west"
+      ],
+      "year": 2020,
+      "readYear": 2026,
+      "pages": 418,
+      "isbn": "9781760982416",
+      "summary": "With the Fall rapidly approaching, Jack West Jr. must uncover the secrets hidden within two long-lost mountains while reeling from devastating losses and relentless pursuit. As rival factions converge on the final artifacts, every trap and fragile alliance is pushed to the breaking point.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/2021/10/9781760982416.jpg"
     },
     {
       "id": "the-two-towers",
@@ -4096,6 +4477,26 @@ window.SHELF = {
       "readYear": 2025,
       "summary": "Edited by Kat Jungnickel, this collection explores creative ways of making and sharing research beyond the written text. It presents tactics such as making objects, performances and media as part of critical inquiry.",
       "cover": "https://m.media-amazon.com/images/I/61Th0Z5SOrL._SL1500_.jpg"
+    },
+    {
+      "id": "troll-mountain",
+      "title": "Troll Mountain",
+      "author": "Matthew Reilly",
+      "status": "read",
+      "genres": [
+        "Fantasy"
+      ],
+      "tags": [
+        "fantasy",
+        "adventure",
+        "ya"
+      ],
+      "year": 2014,
+      "readYear": 2026,
+      "pages": 224,
+      "isbn": "9781743537053",
+      "summary": "When a deadly plague strikes his isolated human tribe and infects his sister Kira, resourceful teenager Raf defies his elders and journeys toward the forbidden fortress of Troll Mountain in search of a legendary cure. Braving treacherous monsters and swamps alongside unlikely allies, he must outwit the brutal trolls to save his people.",
+      "cover": "https://matthewreilly.com/wp-content/uploads/9781760080983.jpg"
     },
     {
       "id": "troubled-blood",
